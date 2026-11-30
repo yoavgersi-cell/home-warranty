@@ -54,7 +54,7 @@ export const part6: ArticleSection[] = [
 </table>
 <p>Two more practical points from our study:</p>
 <ul>
-<li><strong>Older homes and older equipment raise denial risk.</strong> Many complaints involved 15- to 50-year-old furnaces, ACs and washers, where "wear and tear" versus "lack of maintenance" versus "pre-existing" is genuinely hard to call. If most of your systems are old, a plan with code and modification coverage, a narrow pre-existing clause and higher caps is worth paying more for. Our guide to <a href="/articles/best-home-warranty-for-heat-pumps">home warranties for heat pumps and HVAC</a> covers this in detail.</li>
+<li><strong>Older homes and older equipment raise denial risk.</strong> Many complaints involved 15- to 50-year-old furnaces, ACs and washers, where "wear and tear" versus "lack of maintenance" versus "pre-existing" is genuinely hard to call. If most of your systems are old, a plan with code and modification coverage, a narrow pre-existing clause and higher caps is worth paying more for. Our guides to <a href="/articles/best-home-warranty-for-hvac">home warranties for HVAC</a> and <a href="/articles/best-home-warranty-for-heat-pumps">heat pumps</a> cover this in detail.</li>
 <li><strong>High-end appliances are poorly served by most plans.</strong> Built-in refrigerators, pro-style ranges and high-end cooktops showed up repeatedly in cash-out disputes. If your kitchen is high-end, look for an explicit high-end appliance option or keep a separate repair budget - and consider whether a <a href="/articles/best-appliance-insurance">manufacturer's extended warranty or appliance insurance</a> fits better.</li>
 </ul>`,
   },

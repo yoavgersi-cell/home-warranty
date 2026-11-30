@@ -246,5 +246,13 @@
     "height": 864,
     "model": "gpt-image-2",
     "generatedAt": "2026-11-26"
+  },
+  "best-home-warranty-for-hvac": {
+    "image": "/article-images/best-home-warranty-for-hvac.webp",
+    "imageAlt": "Technician in navy uniform kneeling while using a multimeter to check wiring inside an open furnace unit in a basement.",
+    "width": 1536,
+    "height": 864,
+    "model": "gpt-image-2",
+    "generatedAt": "2026-11-30"
   }
 }

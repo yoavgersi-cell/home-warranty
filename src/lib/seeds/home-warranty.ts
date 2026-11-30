@@ -10,6 +10,7 @@ import { buyersSellersGuide } from "./articles/buyers-sellers";
 import { olderHomesGuide } from "./articles/older-homes";
 import { coverageLimitsGuide } from "./articles/coverage-limits";
 import { scamLettersGuide } from "./articles/scam-letters";
+import { hvacGuide } from "./articles/hvac";
 import { worthItGuide } from "./articles/worth-it";
 import { costGuide } from "./articles/cost";
 import { ahsAlternativesGuide } from "./articles/ahs-alternatives";
@@ -1412,6 +1413,7 @@ export const homeWarrantyConfig: SiteConfig = {
     olderHomesGuide,
     coverageLimitsGuide,
     scamLettersGuide,
+    hvacGuide,
     stateHubGuide,
     texasGuide,
     californiaGuide,
