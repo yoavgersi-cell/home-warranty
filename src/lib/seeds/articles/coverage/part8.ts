@@ -37,7 +37,7 @@ export const part8: ArticleSection[] = [
   },
   {
     heading: "How long is the waiting period for home warranty coverage?",
-    body: `<p>Usually 30 days for a new consumer plan. Real estate plans bought at closing generally start at closing with no waiting period. Some companies let you choose a later start date - First American allows up to 60 days on some contracts.</p>`,
+    body: `<p>Usually 30 days for a new consumer plan. Real estate plans bought at closing generally start at closing with no waiting period. Some companies let you choose a later start date - First American allows up to 60 days on some contracts. See <a href="/articles/home-warranty-no-waiting-period">how to get coverage without a waiting period</a>.</p>`,
   },
   {
     heading: "What is the best home warranty for coverage?",
