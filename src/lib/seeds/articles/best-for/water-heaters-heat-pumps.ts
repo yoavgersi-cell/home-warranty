@@ -84,7 +84,7 @@ export const bestForWaterHeaters: ArticleData = {
     },
     {
       heading: "Is a home warranty worth it for a water heater?",
-      body: `<p>It depends on your water heater's age and your plan's cap. Tank water heaters commonly last around 8-12 years; tankless units often last longer with maintenance.</p>
+      body: `<p>Often yes for a tank heater 8+ years old with a plan cap of $1,000 or more; less so for a new heater. Tank water heaters commonly last around 8-12 years; tankless units often last longer with maintenance.</p>
 <h3>Rough replacement costs (estimates)</h3>
 <table>
 <thead><tr><th>Type</th><th>Rough installed cost</th></tr></thead>

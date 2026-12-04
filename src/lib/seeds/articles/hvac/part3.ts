@@ -7,7 +7,7 @@ import type { ArticleSection } from "@/lib/config";
 export const part3: ArticleSection[] = [
   {
     heading: "Is a home warranty worth it for HVAC?",
-    body: `<p>It depends mostly on the age of your system and your budget for a surprise repair.</p>
+    body: `<p>Usually yes for systems 6-12 years old, less so for new ones; it depends mostly on age and your budget for a surprise repair.</p>
 <table>
 <thead><tr><th>Your system</th><th>What's likely in the next year</th><th>Warranty value</th></tr></thead>
 <tbody>

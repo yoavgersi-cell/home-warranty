@@ -127,7 +127,7 @@ export const ahsAlternativesGuide: ArticleData = {
     },
     {
       heading: "Is First American better than American Home Shield?",
-      body: `<p>It depends on what you need. First American offers higher appliance limits ($3,500-$7,000) and full refrigerant coverage on Premium and real estate plans, and had fewer denial complaints in our review study. American Home Shield is available in more states and its ShieldPlatinum plan includes permits, code coverage and an annual HVAC tune-up. See our full <a href="/american-home-shield-vs-first-american">American Home Shield vs. First American comparison</a>.</p>`,
+      body: `<p>For HVAC and appliance limits, usually yes; for availability, no. First American offers higher appliance limits ($3,500-$7,000) and full refrigerant coverage on Premium and real estate plans, and had fewer denial complaints in our review study. American Home Shield is available in more states and its ShieldPlatinum plan includes permits, code coverage and an annual HVAC tune-up. See our full <a href="/american-home-shield-vs-first-american">American Home Shield vs. First American comparison</a>.</p>`,
     },
     {
       heading: "Is 2-10 Home Buyers Warranty part of American Home Shield?",

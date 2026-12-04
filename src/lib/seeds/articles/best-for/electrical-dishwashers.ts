@@ -238,7 +238,7 @@ export const bestForDishwashers: ArticleData = {
     },
     {
       heading: "Will a home warranty replace my dishwasher with the same brand?",
-      body: `<p>Not necessarily. Most contracts promise a replacement of similar features, capacity and efficiency, not the same brand or model, and many allow the company to pay cash instead. If you have a premium brand, check the appliance cap and the replacement language.</p>`,
+      body: `<p>Usually not: most contracts promise a replacement of similar features, capacity and efficiency, not the same brand or model, and many allow the company to pay cash instead. If you have a premium brand, check the appliance cap and the replacement language.</p>`,
     },
     {
       heading: "How we compared dishwasher coverage",

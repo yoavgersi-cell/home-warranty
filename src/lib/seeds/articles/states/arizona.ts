@@ -25,7 +25,7 @@ export const arizonaGuide: ArticleData = {
   sections: [
     {
       heading: "Best home warranty in Arizona: the short answer",
-      body: `<div class="qa"><strong>Quick answer</strong>All seven home warranty companies we track sell in Arizona. Because air conditioning is a health-and-safety system in the Arizona desert, the most important things to compare are the <strong>HVAC limit</strong>, <strong>refrigerant and upgrade coverage</strong>, and how the company handles <strong>emergency AC service</strong>. <strong>American Home Shield</strong> and <strong>First American</strong> publish the strongest AC terms; <strong>Choice Home Warranty</strong> offers simpler, lower-cost plans but agreed to an $11.8 million consent judgment with Arizona's Attorney General in 2026 (without admitting wrongdoing). Arizona law gives you unusually strong protection on pre-existing conditions and caps cancellation fees at the lesser of $75 or 10% of the price.</div>
+      body: `<div class="qa"><strong>Quick answer</strong><strong>Our picks for Arizona:</strong> American Home Shield for the strongest nationwide AC coverage, First American for the highest HVAC limits, and Choice Home Warranty for simpler, lower-cost plans. All seven companies we track sell in Arizona. Because air conditioning is a health-and-safety system in the Arizona desert, the most important things to compare are the <strong>HVAC limit</strong>, <strong>refrigerant and upgrade coverage</strong>, and how the company handles <strong>emergency AC service</strong>. <strong>American Home Shield</strong> and <strong>First American</strong> publish the strongest AC terms; <strong>Choice Home Warranty</strong> offers simpler, lower-cost plans but agreed to an $11.8 million consent judgment with Arizona's Attorney General in 2026 (without admitting wrongdoing). Arizona law gives you unusually strong protection on pre-existing conditions and caps cancellation fees at the lesser of $75 or 10% of the price.</div>
 <p>Arizona is the state where home warranty AC service has been tested most directly by regulators. Two major Attorney General cases - against Landmark Home Warranty in 2021 and Choice Home Warranty in 2026 - centered on what companies promised versus what they delivered, including emergency air conditioning service in extreme heat. This guide explains your rights, which companies sell in Arizona, what Arizona's climate and housing mean for coverage, and how to choose.</p>`,
     },
     {
@@ -131,7 +131,7 @@ ${providerTable("Arizona", {
     },
     {
       heading: "Is AC an emergency under Arizona home warranties?",
-      body: `<p>It depends on the contract's definitions. Arizona's 2021 Landmark settlement turned on how narrowly the company defined "extreme temperatures" for expedited AC service. Read the emergency-service terms and get any response-time promise in writing.</p>`,
+      body: `<p>Often yes in extreme heat, but only as your contract defines an emergency. Arizona's 2021 Landmark settlement turned on how narrowly the company defined "extreme temperatures" for expedited AC service. Read the emergency-service terms and get any response-time promise in writing.</p>`,
     },
     {
       heading: "Sources",

@@ -86,7 +86,7 @@ export const part5: ArticleSection[] = [
   },
   {
     heading: "Will my home warranty replace my AC with a new R-454B system?",
-    body: `<p>It depends on your contract. Some contracts, such as American Home Shield's and 2-10's published terms, cover upgrades needed for compatibility or compliance with SEER, HSPF or refrigerant standards during a covered replacement - within the AC limit. Others exclude incompatibility upgrades or cap payouts when regulations prevent repair. Most also reserve the right to pay cash instead, based on the company's cost or estimate.</p>`,
+    body: `<p>Often, but usually only up to your plan's HVAC limit. Some contracts, such as American Home Shield's and 2-10's published terms, cover upgrades needed for compatibility or compliance with SEER, HSPF or refrigerant standards during a covered replacement - within the AC limit. Others exclude incompatibility upgrades or cap payouts when regulations prevent repair. Most also reserve the right to pay cash instead, based on the company's cost or estimate.</p>`,
   },
   {
     heading: "How much do home warranties pay for refrigerant?",

@@ -332,7 +332,10 @@ export async function ReviewPageView({ slug, ctx }: { slug: string; ctx: SiteCon
     // Extra FAQs are keyed by provider slug.
     ...(REVIEW_EXTRA_FAQS[slug] ?? []),
     ...(provider.customerVoice ? customerVoiceFaqs(provider.name, provider.customerVoice) : []),
-  ].filter((f): f is { question: string; answer: string } => !!f && !!f.answer);
+  ]
+    .filter((f): f is { question: string; answer: string } => !!f && !!f.answer)
+    // Drop repeated questions (e.g. an extra FAQ that restates a generated one).
+    .filter((f, i, all) => all.findIndex((g) => g.question.toLowerCase() === f.question.toLowerCase()) === i);
 
   const faqSchema = {
     "@context": "https://schema.org",

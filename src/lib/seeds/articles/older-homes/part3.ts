@@ -85,7 +85,7 @@ export const part3: ArticleSection[] = [
   },
   {
     heading: "Does a home warranty cover polybutylene pipes?",
-    body: `<p>It depends on the company. First American's basic plan explicitly includes polybutylene piping, while some other contracts exclude it. Even where it's covered, a warranty pays to repair leaks, not to repipe the house.</p>`,
+    body: `<p>Sometimes: a few plans cover polybutylene pipe leaks, but none pays to repipe a house. First American's basic plan explicitly includes polybutylene piping, while some other contracts exclude it. Even where it's covered, a warranty pays to repair leaks, not to repipe the house.</p>`,
   },
   {
     heading: "What is the best home warranty for a 100-year-old house?",

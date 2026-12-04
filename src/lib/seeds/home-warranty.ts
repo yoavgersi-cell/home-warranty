@@ -1435,47 +1435,99 @@ export const homeWarrantyConfig: SiteConfig = {
       slug: "what-is-a-home-warranty",
       title: "What Is a Home Warranty? Coverage, Cost & How It Works",
       description:
-        "A plain-English guide to home warranties - what they cover, how claims work, what they cost, and how they differ from homeowners insurance.",
+        "What a home warranty is, what it covers and excludes, what it costs in 2026 ($40-$85 a month plus a service fee), how claims work and who should buy one.",
       category: "Guides",
-      readTime: "7 min read",
+      readTime: "9 min read",
       publishedAt: "2026-10-12",
-      updatedAt: "2026-10-12",
+      updatedAt: "2026-12-04",
       heroColor: "#FFEBDD",
       author: AUTHOR,
       keyTakeaways: [
-        "A home warranty is a service contract that repairs or replaces covered home systems and appliances that fail from normal wear and tear.",
-        "You pay a premium (monthly or yearly) plus a service call fee - often $60-$150 - each time a technician comes out.",
-        "It is not insurance: homeowners insurance covers sudden damage like fire or storms; a warranty covers breakdowns.",
-        "Coverage caps, exclusions and waiting periods differ widely, so the contract matters as much as the price.",
+        "A home warranty is a one-year service contract that repairs or replaces covered home systems and appliances that fail from normal wear and tear.",
+        "Most plans cost about $40 to $85 a month ($480 to $1,000 a year) in 2026, plus a service fee of about $65 to $150 per claim.",
+        "It is not insurance: homeowners insurance covers sudden damage like fire or storms; a warranty covers breakdowns from age and use.",
+        "Coverage caps, exclusions and the 30-day waiting period on new plans matter as much as the price - read the sample contract before you buy.",
       ],
       sections: [
         {
-          heading: "The short definition",
-          body: `<div class="qa"><strong>Quick answer</strong>A home warranty is a one-year service contract that pays to repair or replace covered home systems (heating, cooling, plumbing, electrical, the water heater) and appliances when they fail from normal wear and tear. You pay a premium - roughly $30 to $90 a month depending on the plan - plus a service call fee, commonly $75-$125, each time a technician comes out. It isn't insurance: it doesn't cover fire, storm or water damage.</div><p>A <strong>home warranty</strong> is a one-year (sometimes multi-year) <strong>service contract</strong> that pays to repair or replace covered home systems and appliances when they break down from normal wear and tear. You pay a premium, and when something covered fails you file a claim, pay a set <strong>service call fee</strong>, and the company sends a technician.</p><p>Home warranties are sold directly to homeowners and are also commonly bought during real estate transactions - often by sellers to reassure buyers.</p>`,
+          heading: "What is a home warranty?",
+          body: `<div class="qa"><strong>Quick answer</strong>A home warranty is a one-year service contract that pays to repair or replace covered home systems (heating, cooling, plumbing, electrical, the water heater) and appliances when they fail from normal wear and tear. Most plans cost about $40 to $85 a month in 2026, plus a service fee of about $65 to $150 each time a technician comes out. It isn't insurance: it doesn't cover fire, storm or water damage.</div><p>A <strong>home warranty</strong> - also called a home service contract or home protection plan - is sold by companies such as <a href="/reviews/choice-home-warranty">Choice Home Warranty</a>, <a href="/reviews/american-home-shield">American Home Shield</a> and <a href="/reviews/first-american">First American</a>. You pay a premium; when a covered item breaks, you file a claim, pay a fixed service fee, and the company sends a technician from its network to repair or replace it.</p><p>Home warranties are bought directly by homeowners and also during home sales, often paid by the seller to reassure the buyer. Most last one year and renew annually.</p>`,
         },
         {
-          heading: "What a home warranty typically covers",
-          body: `<p>Most companies build plans from two groups of items:</p><ul><li><strong>Systems</strong> - heating, air conditioning, ductwork, plumbing, electrical and water heaters.</li><li><strong>Appliances</strong> - refrigerator, oven/range, dishwasher, built-in microwave, garbage disposal, clothes washer and dryer.</li></ul><p>Many sell systems-only and appliances-only plans, a combination plan, and a premium tier with higher caps and extras such as roof leak repair or code-upgrade coverage. Pools, spas, well pumps and septic systems are usually optional add-ons.</p><p class="cta-row"><a href="/articles/what-does-a-home-warranty-cover">→ What does a home warranty cover? Our item-by-item guide</a></p>`,
+          heading: "What does a home warranty cover?",
+          body: `<p>Most plans cover two groups of items, sold separately or together:</p>
+<table>
+<thead><tr><th>Systems plans usually cover</th><th>Appliance plans usually cover</th><th>Usually optional add-ons</th></tr></thead>
+<tbody>
+<tr><td>Heating and furnace</td><td>Refrigerator</td><td>Pool and spa equipment</td></tr>
+<tr><td>Air conditioning</td><td>Oven, range and cooktop</td><td>Well pump</td></tr>
+<tr><td>Ductwork</td><td>Dishwasher</td><td>Septic system</td></tr>
+<tr><td>Plumbing (leaks, stoppages)</td><td>Built-in microwave</td><td>Limited roof leak repair</td></tr>
+<tr><td>Electrical system</td><td>Garbage disposal</td><td>Second refrigerator or freezer</td></tr>
+<tr><td>Water heater</td><td>Clothes washer and dryer</td><td>Central vacuum</td></tr>
+</tbody>
+</table>
+<p>Each covered item has a dollar limit - commonly $2,000 to $5,000 per item, and no dollar limit on conventional HVAC at First American. See our <a href="/articles/what-does-a-home-warranty-cover">item-by-item coverage guide</a> and <a href="/articles/home-warranty-coverage-limits">coverage limits comparison</a>.</p>`,
+        },
+        {
+          heading: "What doesn't a home warranty cover?",
+          body: `<p>Home warranties don't cover pre-existing problems, failures from missed maintenance or improper installation, damage from fire, storms or water (that's insurance), code upgrades and permits on most plans, or costs above the plan's limit. The roof, foundation, windows and structural items are also excluded, and new plans have a 30-day waiting period. Our <a href="/articles/home-warranty-claim-denied">claim denial guide</a> explains each exclusion.</p>`,
         },
         {
           heading: "How does a home warranty work?",
-          body: `<p>When a covered item stops working, you file a claim online, in an app or by phone. The company assigns a contractor from its network (some plans let you choose your own with approval), you pay the service fee at the visit, and the technician diagnoses the problem. If it's covered, the company repairs it up to the plan's cap, replaces it if repair isn't practical, or sometimes offers cash instead. See our step-by-step guide to <a href="/articles/how-to-file-a-home-warranty-claim">filing a home warranty claim</a>.</p>`,
+          body: `<p>You file a claim when something covered breaks, pay the service fee, and the company sends a contractor who repairs or replaces the item up to the plan's limit.</p>
+<ol>
+<li><strong>Something breaks.</strong> Stop using it if it's unsafe.</li>
+<li><strong>File a claim</strong> online, in the app or by phone - not with your own contractor, or the claim can be denied.</li>
+<li><strong>A contractor is assigned</strong> from the company's network, usually within 24-48 hours for non-emergencies.</li>
+<li><strong>You pay the service fee</strong> (about $65-$150) and the technician diagnoses the problem.</li>
+<li><strong>The company decides</strong>: repair, replace, offer cash instead, or deny if the failure isn't covered.</li>
+<li><strong>You pay any extra</strong> - costs above the limit or excluded parts such as code upgrades.</li>
+</ol>
+<p>See our step-by-step guide to <a href="/articles/how-to-file-a-home-warranty-claim">filing a home warranty claim</a>.</p>`,
+        },
+        {
+          heading: "How much does a home warranty cost?",
+          body: `<p>Most home warranties cost about $40 to $85 a month ($480 to $1,000 a year) in 2026, plus a service fee of about $65 to $150 per claim.</p>
+<table>
+<thead><tr><th>Cost</th><th>Typical range (2026)</th></tr></thead>
+<tbody>
+<tr><td>Systems-only or basic plan</td><td>About $30-$45 a month</td></tr>
+<tr><td>Systems and appliances combined</td><td>About $55-$90 a month</td></tr>
+<tr><td>Service fee per claim</td><td>About $65-$150</td></tr>
+<tr><td>Add-ons (pool, well, septic, roof)</td><td>About $5-$30 a month each</td></tr>
+<tr><td>One-year plan bought at closing</td><td>About $400-$850</td></tr>
+</tbody>
+</table>
+<p>Prices vary by company, state, home size and the service fee you choose. Our <a href="/articles/how-much-does-a-home-warranty-cost">home warranty cost guide</a> has 2026 prices for each company.</p>`,
         },
         {
           heading: "Is a home warranty insurance?",
-          body: `<p>No. A home warranty is a service contract, not an insurance policy - though some states regulate home warranty companies through their insurance departments, which is why people often call it "home warranty insurance." Homeowners insurance pays for sudden damage from events like fire, storms and burst pipes; a home warranty pays to repair or replace covered systems and appliances that wear out. Most homeowners who have a warranty also need insurance. Our <a href="/articles/home-warranty-vs-homeowners-insurance">home warranty vs homeowners insurance guide</a> maps exactly who pays for what.</p>`,
+          body: `<p>No. A home warranty is a service contract, not an insurance policy - though some states regulate warranty companies through their insurance departments, which is why people often call it "home warranty insurance." Homeowners insurance pays for sudden damage from events like fire, storms and burst pipes; a home warranty pays to repair or replace covered systems and appliances that wear out. Most homeowners who have a warranty also need insurance, and your lender requires insurance - never a warranty. Our <a href="/articles/home-warranty-vs-homeowners-insurance">home warranty vs homeowners insurance guide</a> maps exactly who pays for what.</p>`,
         },
         {
-          heading: "What it costs",
-          body: `<p>Typical plans cost roughly <strong>$300-$700 a year</strong>, with premium tiers and add-ons costing more. On top of the premium you pay a service call fee - commonly $60-$150 - each time a technician visits. Prices vary by state, ZIP code, home size and the service fee you choose. Our <a href="/articles/how-much-does-a-home-warranty-cost">home warranty cost guide</a> breaks this down.</p>`,
+          heading: "Is a home warranty worth it?",
+          body: `<p>For some homeowners, yes: it's most useful if your systems and appliances are 8+ years old and a surprise $1,000-$7,000 repair would strain your budget. If your home is new, your equipment is under manufacturer warranty, or you have a solid emergency fund, you may do better saving the premium. Our <a href="/articles/is-a-home-warranty-worth-it">is a home warranty worth it</a> guide works through the math with real repair costs.</p>`,
         },
         {
-          heading: "What it doesn't cover",
-          body: `<p>The most common exclusions are <strong>pre-existing conditions</strong>, damage from <strong>lack of maintenance</strong> or improper installation, <strong>code upgrades and permits</strong> (unless the plan includes them), and anything over the plan's <strong>coverage cap</strong>. Most new plans also have a <strong>30-day waiting period</strong>. Read more in <a href="/articles/home-warranty-claim-denied">why home warranty claims get denied</a>.</p>`,
+          heading: "Who should buy a home warranty?",
+          body: `<table>
+<thead><tr><th>Usually a good fit</th><th>Usually not needed</th></tr></thead>
+<tbody>
+<tr><td>Buyers of an older home with aging HVAC, water heater or appliances</td><td>Owners of a new home under builder and manufacturer warranties</td></tr>
+<tr><td>Homeowners who want one number to call and predictable repair costs</td><td>Homeowners with a large emergency fund who prefer their own contractors</td></tr>
+<tr><td>Landlords who want repairs handled quickly</td><td>Anyone whose main worry is storm, fire or water damage (that's insurance)</td></tr>
+</tbody>
+</table>
+<p>Buying a home? See <a href="/articles/home-warranty-for-home-buyers-and-sellers">home warranties for buyers and sellers</a> and <a href="/articles/best-home-warranty-for-older-homes">the best home warranty for older homes</a>.</p>`,
         },
         {
-          heading: "Home warranty vs homeowners insurance",
-          body: `<p>Homeowners insurance covers sudden, accidental damage - fire, storms, theft - and liability. A home warranty covers the slow, inevitable breakdown of systems and appliances. They cover different risks, and a warranty never replaces the insurance your lender requires. See <a href="/articles/home-warranty-vs-homeowners-insurance">home warranty vs homeowners insurance</a>.</p><p>Ready to compare? See our <a href="/">home warranty rankings</a> or reviews of <a href="/reviews/choice-home-warranty">Choice</a> and <a href="/reviews/american-home-shield">American Home Shield</a>.</p><p class="cta-row"><a href="/articles/home-warranty-guide">→ Read the complete home warranty guide</a></p>${DISCLAIMER}`,
+          heading: "How do I choose a home warranty company?",
+          body: `<p>Compare the coverage limits on your most expensive items first (usually HVAC), then the exclusions, service fee, availability in your state and price. Read the sample contract for your state before buying, and check complaint records. Our <a href="/">home warranty rankings</a> compare seven companies; for most homeowners who want simple, moderately priced coverage, <a href="/reviews/choice-home-warranty">Choice Home Warranty</a> is our featured pick, and <a href="/reviews/american-home-shield">American Home Shield</a> and <a href="/reviews/first-american">First American</a> offer higher limits. Be wary of "final notice" letters about warranties - see our <a href="/articles/home-warranty-scam-letters">scam letter guide</a>.</p><p class="cta-row"><a href="/articles/home-warranty-guide">→ Read the complete home warranty guide</a></p>`,
+        },
+        {
+          heading: "Sources",
+          body: `<p>Prices and limits are from our <a href="/articles/how-much-does-a-home-warranty-cost">2026 cost research</a> (company listings, This Old House's analysis of more than 4,000 quotes and NerdWallet's 2026 analysis) and our <a href="/articles/home-warranty-coverage-limits">coverage limits comparison</a> (company plan pages and sample agreements). Coverage descriptions reflect the published plans of the seven companies we track. Terms vary by state and contract version.</p>${DISCLAIMER}`,
         },
       ],
     },
@@ -1528,35 +1580,92 @@ export const homeWarrantyConfig: SiteConfig = {
       slug: "american-home-shield-plans",
       title: "American Home Shield Plans: Silver vs Gold vs Platinum",
       description:
-        "What each American Home Shield plan covers, reported prices, coverage caps, add-ons and which tier fits your home.",
+        "American Home Shield's ShieldSilver, ShieldGold and ShieldPlatinum compared: what each covers, 2026 prices, limits, service fees, add-ons and which to choose.",
       category: "Provider Guides",
-      readTime: "6 min read",
+      readTime: "10 min read",
       publishedAt: "2026-10-12",
-      updatedAt: "2026-10-12",
+      updatedAt: "2026-12-04",
       heroColor: "#FDE1CB",
       author: AUTHOR,
       keyTakeaways: [
-        "ShieldSilver covers 14 home systems; ShieldGold adds 9 appliances; ShieldPlatinum adds roof leak, an HVAC tune-up and permits/code coverage.",
-        "Reported prices are roughly $30-$40, $50-$60 and $80-$90 a month.",
-        "Appliance caps are $2,000 each on Gold and $4,000 each on Platinum; HVAC is capped at $5,000.",
-        "You choose a $100 or $125 service fee.",
+        "ShieldSilver covers home systems only; ShieldGold adds kitchen and laundry appliances; ShieldPlatinum adds roof leak repair, an HVAC tune-up, permits and code coverage and unlimited refrigerant.",
+        "Reported prices are roughly $30-$40 (Silver), $50-$60 (Gold) and $80-$90 (Platinum) a month, plus a $100 or $125 service fee.",
+        "HVAC is capped at $5,000 per system on all three; appliances at $2,000 each on Gold and $4,000 on Platinum; the total cap is $50,000 per term.",
+        "ShieldGold fits most homes; ShieldPlatinum is worth it for older HVAC systems or high-end appliances. Real estate plans use different names (ShieldEssential, ShieldPlus, ShieldComplete).",
       ],
       sections: [
         {
-          heading: "ShieldSilver",
-          body: `<div class="qa"><strong>Quick answer</strong>American Home Shield sells three plans. ShieldSilver covers home systems only (reported at about $30-$40 a month). ShieldGold adds kitchen and laundry appliances with a $2,000 per-appliance limit (about $50-$60). ShieldPlatinum adds roof leak repair up to $1,000, an annual HVAC tune-up, permits and code coverage, unlimited refrigerant and a $4,000 appliance limit (about $80-$90). You choose a $100 or $125 service fee.</div><p>Covers home systems only - heating, cooling, plumbing, electrical, water heater and more. Reported at roughly $30-$40 a month. Best for homes with newer appliances.</p>`,
+          heading: "What are American Home Shield's plans?",
+          body: `<div class="qa"><strong>Quick answer</strong>American Home Shield sells three consumer plans. ShieldSilver covers home systems only (about $30-$40 a month). ShieldGold adds kitchen and laundry appliances with a $2,000 limit per appliance (about $50-$60). ShieldPlatinum adds roof leak repair up to $1,000, an annual HVAC tune-up, $250 for permits and code, unlimited refrigerant and a $4,000 appliance limit (about $80-$90). All three cap HVAC at $5,000 per system, and you choose a $100 or $125 service fee.</div>
+<table>
+<thead><tr><th></th><th>ShieldSilver</th><th>ShieldGold</th><th>ShieldPlatinum</th></tr></thead>
+<tbody>
+<tr><td>Reported monthly price</td><td>About $30-$40</td><td>About $50-$60</td><td>About $80-$90</td></tr>
+<tr><td>Home systems (HVAC, plumbing, electrical, water heater)</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Kitchen and laundry appliances</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>HVAC limit</td><td>$5,000 per system</td><td>$5,000 per system</td><td>$5,000 per system</td></tr>
+<tr><td>Appliance limit</td><td>-</td><td>$2,000 each</td><td>$4,000 each</td></tr>
+<tr><td>Refrigerant</td><td>$10 per pound</td><td>$10 per pound</td><td>Unlimited</td></tr>
+<tr><td>Roof leak repair</td><td>No</td><td>No</td><td>Up to $1,000</td></tr>
+<tr><td>Annual HVAC tune-up</td><td>No</td><td>No</td><td>Yes</td></tr>
+<tr><td>Permits, code violations, modifications</td><td>No</td><td>No</td><td>Up to $250</td></tr>
+<tr><td>Total limit per term</td><td>$50,000</td><td>$50,000</td><td>$50,000</td></tr>
+<tr><td>Service fee options</td><td>$100 or $125</td><td>$100 or $125</td><td>$100 or $125</td></tr>
+</tbody>
+</table>
+<p><em>Sources: American Home Shield plan pages; NerdWallet, Forbes and This Old House reviews (2025-2026). Prices are reported ranges and vary by state, home size and service fee; terms vary by state.</em></p>`,
         },
         {
-          heading: "ShieldGold",
-          body: `<p>Everything in ShieldSilver plus 9 kitchen and laundry appliances, with a $2,000 cap per appliance. Reported at roughly $50-$60 a month. The most balanced tier for most homes.</p>`,
+          heading: "What does the AHS ShieldSilver plan cover?",
+          body: `<p>ShieldSilver covers home systems only: heating, air conditioning, ductwork, plumbing, the water heater (including tankless), and the electrical system, including ceiling fans, doorbells and exhaust fans, plus the garage door opener. It's reported at roughly $30-$40 a month. It's the cheapest way to get AHS's $5,000-per-system HVAC limit, and it fits homes with newer appliances or appliances still under manufacturer warranty.</p>`,
         },
         {
-          heading: "ShieldPlatinum",
-          body: `<p>Everything in ShieldGold plus roof leak repair (up to $1,000), an HVAC tune-up, and permits and code-violation coverage, with appliance caps of $4,000 each. Reported at roughly $80-$90 a month. Best for older homes where code upgrades could come up.</p>`,
+          heading: "What does the AHS ShieldGold plan cover?",
+          body: `<p>ShieldGold covers everything in ShieldSilver plus the refrigerator (including the ice maker), range, oven and cooktop, dishwasher, built-in microwave, garbage disposal, clothes washer and dryer, each up to $2,000. It's reported at roughly $50-$60 a month and is the most balanced AHS tier for most homes.</p>`,
         },
         {
-          heading: "What add-ons and service fees does American Home Shield offer?",
-          body: `<p>Optional add-ons include pool/spa, well pump, septic pump, guest unit and electronics, reported at roughly $5-$18 a month each. You choose a $100 or $125 service fee per request. See the full <a href="/reviews/american-home-shield">American Home Shield review</a> or compare <a href="/american-home-shield-vs-choice-home-warranty">AHS vs Choice</a>.</p><p class="cta-row"><a href="/articles/home-warranty-guide">→ Read the complete home warranty guide</a></p>${DISCLAIMER}`,
+          heading: "What does the AHS ShieldPlatinum plan cover?",
+          body: `<p>ShieldPlatinum covers everything in ShieldGold and adds roof leak repair up to $1,000, an annual HVAC tune-up, up to $250 for permits, code violations and modifications, unlimited refrigerant and a higher $4,000 limit per appliance. It's reported at roughly $80-$90 a month and is the most complete consumer plan we track at a national company.</p>`,
+        },
+        {
+          heading: "AHS ShieldGold vs ShieldPlatinum: which is better?",
+          body: `<p>ShieldGold is the better value for most homes; ShieldPlatinum is worth the extra $25-$30 a month if your AC is more than about 8 years old, you have high-end appliances, or you want roof leak coverage.</p>
+<table>
+<thead><tr><th>Choose ShieldGold if...</th><th>Choose ShieldPlatinum if...</th></tr></thead>
+<tbody>
+<tr><td>Your HVAC is newer and unlikely to need refrigerant</td><td>Your AC is older: unlimited refrigerant can save hundreds of dollars on a single leak repair</td></tr>
+<tr><td>Your appliances cost under about $2,000 to replace</td><td>You have high-end or built-in appliances that cost more than $2,000</td></tr>
+<tr><td>You don't need roof coverage</td><td>You want limited roof leak repair and a yearly HVAC tune-up</td></tr>
+<tr><td>You want the lower premium</td><td>Your home is older and code or permit work is likely on a replacement</td></tr>
+</tbody>
+</table>
+<p>If you'd book an annual tune-up anyway, Platinum's included visit offsets part of the price difference - and it gives you maintenance records that help prevent denials. See our <a href="/articles/best-home-warranty-for-hvac">best home warranty for HVAC</a> guide.</p>`,
+        },
+        {
+          heading: "What are ShieldEssential, ShieldPlus and ShieldComplete?",
+          body: `<p>They're American Home Shield's real estate plans - bought as part of a home sale, usually paid at closing, with buyer coverage that starts at closing rather than after a waiting period. Their contents and limits differ from the consumer Silver, Gold and Platinum plans (one AHS real estate page lists HVAC coverage up to $15,000), so compare a real estate brochure only with other real estate plans. ShieldComplete is AHS's top real estate tier and the closest match to ShieldPlatinum. See <a href="/articles/home-warranty-for-home-buyers-and-sellers">home warranties for buyers and sellers</a>.</p>`,
+        },
+        {
+          heading: "How much does American Home Shield cost?",
+          body: `<p>American Home Shield is reported at roughly $30-$40 a month for ShieldSilver, $50-$60 for ShieldGold and $80-$90 for ShieldPlatinum, plus a $100 or $125 service fee per request. Choosing the $125 fee lowers the monthly price. Add-ons such as pool and spa, well pump, septic pump, guest unit and electronics are reported at roughly $5-$18 a month each. Your quote depends on your address and home size. Compare prices across companies in our <a href="/articles/how-much-does-a-home-warranty-cost">home warranty cost guide</a>.</p>`,
+        },
+        {
+          heading: "What are the limits and exclusions to know about?",
+          body: `<ul>
+<li><strong>HVAC:</strong> $5,000 per system on every plan - below the cost of many full AC replacements (about $6,000 on average in 2026). See our <a href="/articles/home-warranty-coverage-limits">coverage limits comparison</a>.</li>
+<li><strong>Refrigerant:</strong> $10 per pound on Silver and Gold, inside the HVAC limit; unlimited on Platinum or as an add-on.</li>
+<li><strong>Waiting period:</strong> 30 days on new consumer plans; real estate plans start at closing. See <a href="/articles/home-warranty-no-waiting-period">waiting periods explained</a>.</li>
+<li><strong>Availability:</strong> AHS isn't sold in Alaska or Hawaii.</li>
+<li><strong>Exclusions:</strong> pre-existing problems, damage from outside causes, and code and permit work beyond Platinum's $250 allowance.</li>
+</ul>`,
+        },
+        {
+          heading: "Is American Home Shield worth it compared with other companies?",
+          body: `<p>AHS is a strong choice if you want high, clearly published limits and the broadest top tier; it's not the cheapest. Choice Home Warranty is usually less expensive and pays up to $3,000 per covered item on both of its plans, which is higher than ShieldGold's $2,000 appliance limit but lower than AHS's $5,000 HVAC limit. First American has higher HVAC limits where it's sold. Compare <a href="/american-home-shield-vs-choice-home-warranty">AHS vs Choice</a>, <a href="/american-home-shield-vs-first-american">AHS vs First American</a> and <a href="/american-home-shield-vs-select-home-warranty">AHS vs Select</a>, read the full <a href="/reviews/american-home-shield">American Home Shield review</a>, or see the <a href="/articles/american-home-shield-alternatives">best American Home Shield alternatives</a>.</p>`,
+        },
+        {
+          heading: "Sources",
+          body: `<p>American Home Shield plan pages (ShieldSilver, ShieldGold, ShieldPlatinum), coverage pages and real estate plan pages; NerdWallet, Forbes Advisor and This Old House reviews (2025-2026); Angi 2026 cost guides for AC replacement costs. Prices are reported ranges; confirm current pricing and the sample agreement for your state before buying.</p>${DISCLAIMER}`,
         },
       ],
     },

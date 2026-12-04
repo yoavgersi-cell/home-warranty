@@ -62,11 +62,11 @@ export function MedicalSources({ vertical }: { vertical: string }) {
       <div className="mb-3 flex items-center gap-2">
         <BookOpen className="h-4 w-4 text-[#B4500B]" strokeWidth={2} />
         <h2 className="text-[15px] font-bold uppercase tracking-[0.05em] text-[#191919]">
-          Sources &amp; references
+          Sources we use across our guides
         </h2>
       </div>
       <p className="mb-4 text-[13px] leading-relaxed text-gray-500">
-        Regulatory and ownership facts on this page come from public records. Pricing, plan and
+        These are the public records and company materials behind our guides. Regulatory and ownership facts come from public records. Pricing, plan and
         contract details come from each provider&apos;s published information. This content is for
         information only and is not legal, insurance or financial advice - always read the full
         contract before buying a plan.

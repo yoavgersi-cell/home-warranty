@@ -561,7 +561,7 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
                 </div>
                 <p className="text-[15.5px] leading-[1.8] text-gray-800 sm:text-[16px]">
                   <span className="font-bold text-[#191919]">{verdictWinner.name}</span> is the
-                  stronger pick for most people - <BoldKeyFacts text={shortAnswerReason.replace(/\.$/, "")} />.{" "}
+                  stronger pick for most people: <BoldKeyFacts text={shortAnswerReason.replace(/\.$/, "").replace(/^([A-Z])(?=[a-z])/, (c) => c.toLowerCase())} />.{" "}
                   Full reasoning, pricing and the cases where {verdictRunnerUp.name} wins are below.
                 </p>
               </div>
@@ -720,10 +720,10 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
               <p className="mt-3 text-[15px] leading-[1.8] text-gray-600">
                 {ctx.vertical === "weight-loss"
                   ? "Both are solid GLP-1 weight loss providers, and honestly you can’t go too wrong either way."
-                  : "Both are credible providers in this category, and the right pick comes down to fit."}{" "}
-                So instead of crowning a &ldquo;winner,&rdquo; here&rsquo;s the
-                real rundown on each - what you get, what it actually costs, and what
-                real customers are saying - so you can pick the one that fits <em>you</em>.
+                  : "Both are credible providers in this category."}{" "}
+                {verdictWinner
+                  ? <>Our pick for most people is above; here&rsquo;s the full rundown on each - what you get, what it actually costs, and what real customers are saying - so you can check it fits <em>you</em>.</>
+                  : <>Here&rsquo;s the real rundown on each - what you get, what it actually costs, and what real customers are saying - so you can pick the one that fits <em>you</em>.</>}
               </p>
             </div>
 

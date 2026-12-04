@@ -25,7 +25,7 @@ export const part8: ArticleSection[] = [
   },
   {
     heading: "Does a home warranty cover pre-existing conditions?",
-    body: `<p>It depends on the plan. Many plans exclude all pre-existing conditions, known or not. Many real estate (home buyer) plans cover unknown or undetectable pre-existing conditions - defects that couldn't have been found by a visual inspection or simple mechanical test. Check the exact wording in your contract and any state rules.</p>`,
+    body: `<p>Usually not known ones, and often not unknown ones either. Many plans exclude all pre-existing conditions, known or not. Many real estate (home buyer) plans cover unknown or undetectable pre-existing conditions - defects that couldn't have been found by a visual inspection or simple mechanical test. Check the exact wording in your contract and any state rules.</p>`,
   },
   {
     heading: "Can I use my own contractor and get reimbursed?",
@@ -37,7 +37,7 @@ export const part8: ArticleSection[] = [
   },
   {
     heading: "How long does a home warranty company have to respond to a claim?",
-    body: `<p>It depends on your contract and state. Many companies advertise target times for scheduling service, with faster handling promised for emergencies such as loss of heat or cooling, and some states set rules for emergency or health-and-safety repairs or for unpaid claims - Utah, for example, lets contract holders claim against the provider's insurer if a claim isn't paid within 60 days of proof of loss. If your claim is stalled, ask in writing for a timeline and escalate.</p>`,
+    body: `<p>Usually 24-48 hours to schedule service, though few states set a legal deadline (Texas contracts must state service normally begins within 48 hours). Many companies advertise target times for scheduling service, with faster handling promised for emergencies such as loss of heat or cooling, and some states set rules for emergency or health-and-safety repairs or for unpaid claims - Utah, for example, lets contract holders claim against the provider's insurer if a claim isn't paid within 60 days of proof of loss. If your claim is stalled, ask in writing for a timeline and escalate.</p>`,
   },
   {
     heading: "Should I cancel my home warranty after a denied claim?",
