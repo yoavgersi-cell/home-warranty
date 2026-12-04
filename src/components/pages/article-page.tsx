@@ -28,6 +28,30 @@ const ARTICLE_SEO_OVERRIDES: Record<string, { title: string; description: string
 
 const ARTICLE_QUICK_ANSWERS: Record<string, string> = {};
 
+// FAQ answers: search engines and AI assistants show a short answer, so the
+// FAQPage text is the section's lead (its first paragraph, plus the next one
+// when the first is very short) rather than the whole body. The full section
+// stays on the page.
+function faqAnswerText(html: string): string {
+  const plain = (h: string) =>
+    h.replace(/<[^>]*>/g, "").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+  const paras = (html.match(/<p[^>]*>[\s\S]*?<\/p>|<div class="qa">[\s\S]*?<\/div>/g) ?? [])
+    // Skip table captions / source notes (paragraphs that are all italics) and CTA rows.
+    .filter((h) => !/^<p[^>]*>\s*<em>[\s\S]*<\/em>\s*<\/p>$/.test(h) && !/class="cta-row"/.test(h))
+    .map((h) => plain(h).replace(/^Quick (answer|verdict)\s*/i, ""))
+    .filter(Boolean);
+  if (!paras.length) return plain(html);
+  let out = paras[0];
+  if (out.split(" ").length < 25 && paras[1]) out += " " + paras[1];
+  return out;
+}
+
+function formatLongDate(iso: string): string {
+  const d = new Date(iso + "T00:00:00Z");
+  if (isNaN(d.getTime())) return iso;
+  return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+}
+
 export async function articleMetadata(slug: string, ctx: SiteContext): Promise<Metadata> {
   const config = await getConfig(ctx.vertical);
   const article = (config.articles ?? []).find((a) => a.slug === slug);
@@ -220,7 +244,7 @@ export async function ArticlePageView({ slug, ctx }: { slug: string; ctx: SiteCo
     dateModified: latestUpdate(article.updatedAt),
     wordCount,
     articleSection: article.category,
-    author: author
+    author: author && author.id !== "editorial"
       ? {
           "@type": "Person",
           name: author.credentials ? `${author.name}, ${author.credentials}` : author.name,
@@ -230,7 +254,7 @@ export async function ArticlePageView({ slug, ctx }: { slug: string; ctx: SiteCo
       : {
           "@type": "Organization",
           name: article.author || ctx.brandDomain,
-          url: ctx.origin,
+          url: canonicalUrl(ctx, "/about"),
         },
     publisher: publisherSchema(),
     // Medical guides are typed as a MedicalWebPage so reviewedBy /
@@ -294,7 +318,7 @@ export async function ArticlePageView({ slug, ctx }: { slug: string; ctx: SiteCo
             name: s.heading,
             acceptedAnswer: {
               "@type": "Answer",
-              text: s.body.replace(/<[^>]*>/g, ""),
+              text: faqAnswerText(s.body),
             },
           })),
         }
@@ -356,7 +380,11 @@ export async function ArticlePageView({ slug, ctx }: { slug: string; ctx: SiteCo
             <p className="mt-2.5 max-w-[640px] text-[15px] leading-[1.55] text-gray-600 sm:text-[16px]">
               {article.description}
             </p>
-            <p className="mt-3 text-[12px] text-gray-500">Updated <time dateTime={latestUpdate(article.updatedAt)}>{formattedDate}</time></p>
+            <p className="mt-3 text-[12px] text-gray-500">
+              By <Link href={hubLink(ctx, "/about")} className="font-semibold text-gray-700 hover:underline">{article.author || ctx.brandDomain}</Link>
+              {" · "}Published <time dateTime={article.publishedAt}>{formatLongDate(article.publishedAt)}</time>
+              {" · "}Updated <time dateTime={latestUpdate(article.updatedAt)}>{formattedDate}</time>
+            </p>
             <MedicalReviewBar path={`/articles/${slug}`} className="mt-4 max-w-[760px]" />
             {article.image && (
               // Hero image: the LCP element on most article pages, so it loads
@@ -696,7 +724,11 @@ export async function ArticlePageView({ slug, ctx }: { slug: string; ctx: SiteCo
             </div>
           )}
 
-          <MedicalSources vertical={ctx.vertical} />
+          {/* Articles with their own page-specific sources section don't also get the
+              site-wide list, which would cite records unrelated to the topic. */}
+          {!article.sections.some((sec) => /^(sources|how we (compared|researched)|methodology)/i.test(sec.heading.trim()) || /sources and methodology/i.test(sec.heading)) && (
+            <MedicalSources vertical={ctx.vertical} />
+          )}
 
           </div>
         </div>

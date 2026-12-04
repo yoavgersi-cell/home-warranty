@@ -5,7 +5,7 @@ import type { ArticleSection } from "@/lib/config";
 export const part6: ArticleSection[] = [
   {
     heading: "How do home warranty companies make money?",
-    body: `<p>Understanding the business model explains almost every clause in a home warranty contract - and helps you predict where friction will come from.</p>
+    body: `<p>By collecting more in premiums and service fees than they pay out in repairs - and by negotiating low contractor rates. Understanding this business model explains almost every clause in a home warranty contract.</p>
 <h3>Premiums are pooled</h3>
 <p>Like insurance, a home warranty works by pooling. Many customers pay premiums; only some file large claims in a given year. The company profits when total premiums and service fees exceed what it pays contractors and for replacements, plus its operating and marketing costs.</p>
 <h3>Contractor networks lower repair costs</h3>

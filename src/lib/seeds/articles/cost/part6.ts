@@ -22,7 +22,7 @@ export const part6: ArticleSection[] = [
   },
   {
     heading: "Is the cheapest home warranty a good deal?",
-    body: `<p>Not necessarily. The cheapest plans usually get there in one of three ways: lower per-item caps, more exclusions, or a narrower list of covered items. That matters because a home warranty's value comes almost entirely from big-ticket failures - an air conditioner (about $6,000 to replace), a furnace (about $4,800) or a water heater (about $600-$2,500). A $40 plan with a $1,500 HVAC limit can leave you paying $4,500 toward a new AC; a $60 plan with a $5,000 limit leaves about $1,000.</p>
+    body: `<p>Usually not. The cheapest plans usually get there in one of three ways: lower per-item caps, more exclusions, or a narrower list of covered items. That matters because a home warranty's value comes almost entirely from big-ticket failures - an air conditioner (about $6,000 to replace), a furnace (about $4,800) or a water heater (about $600-$2,500). A $40 plan with a $1,500 HVAC limit can leave you paying $4,500 toward a new AC; a $60 plan with a $5,000 limit leaves about $1,000.</p>
 <p>When comparing, line up these numbers for each plan: HVAC limit, appliance limits, refrigerant and permit coverage, how cash-outs are calculated, and the service fee. Our <a href="/">2026 rankings</a> compare all seven companies on these terms, and our <a href="/articles/home-warranty-claim-denied">denied claims guide</a> explains how caps and cash-outs play out in real claims.</p>`,
   },
   {

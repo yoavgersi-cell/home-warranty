@@ -59,7 +59,7 @@ export const part2: ArticleSection[] = [
   },
   {
     heading: "Does a home warranty pay for a new R-454B or SEER2 system?",
-    body: `<p>This is the most important HVAC question in 2026, because almost every AC or heat pump replacement now involves both a new refrigerant and a higher efficiency standard.</p>
+    body: `<p>Usually yes, up to your plan's HVAC limit, at companies that cover efficiency and refrigerant upgrades (such as American Home Shield); plans that exclude code and mandated upgrades (such as Choice and Select) may leave matching parts to you. Almost every 2026 AC or heat pump replacement involves both a new refrigerant and a higher efficiency standard.</p>
 <p><strong>The rules changed.</strong> Since January 2023, new central AC systems must meet DOE minimums of 13.4 SEER2 in the North and 14.3 SEER2 (for most residential sizes) in the Southeast and Southwest. And under the EPA's refrigerant transition, new residential AC and heat pump systems have moved from R-410A to lower-impact refrigerants such as R-454B and R-32. A failed R-410A condenser often can't simply be swapped for an identical unit; the matching indoor coil, line set or both may need to change too.</p>
 <p><strong>How companies handle it:</strong></p>
 <ul>

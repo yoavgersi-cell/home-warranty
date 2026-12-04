@@ -25,7 +25,7 @@ export const part8: ArticleSection[] = [
   },
   {
     heading: "Does a home warranty cover the refrigerator ice maker?",
-    body: `<p>It depends on the company. American Home Shield covers a refrigerator's built-in ice maker on ShieldGold and ShieldPlatinum, while Choice's contract excerpts exclude ice makers, ice crushers and dispensers. Ice makers are the most commonly reported refrigerator problem in Consumer Reports' surveys, so check this line if your refrigerator has one.</p>`,
+    body: `<p>Sometimes: American Home Shield covers a refrigerator's built-in ice maker on ShieldGold and ShieldPlatinum, while Choice's contract excerpts exclude ice makers, ice crushers and dispensers. Ice makers are the most commonly reported refrigerator problem in Consumer Reports' surveys, so check this line if your refrigerator has one.</p>`,
   },
   {
     heading: "Does a home warranty cover garage doors?",

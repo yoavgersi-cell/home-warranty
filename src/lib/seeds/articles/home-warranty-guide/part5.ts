@@ -76,7 +76,7 @@ export const part5: ArticleSection[] = [
   },
   {
     heading: "What is the best home warranty company?",
-    body: `<p>It depends on your home and priorities. In our rankings, <a href="/reviews/choice-home-warranty">Choice Home Warranty</a> is our top pick for value, with two simple plans and a $3,000 per-item cap. <a href="/reviews/american-home-shield">American Home Shield</a> offers the highest caps and broadest top-tier coverage, including permits and code upgrades. <a href="/reviews/select-home-warranty">Select</a> is the lowest-cost option but has low per-item caps. Compare caps and exclusions, not just price - see the <a href="/">full rankings</a>.</p>`,
+    body: `<p>For most homeowners, Choice Home Warranty is our top pick for value, and American Home Shield is best for the highest caps and broadest top-tier coverage. In our rankings, <a href="/reviews/choice-home-warranty">Choice Home Warranty</a> is our top pick for value, with two simple plans and a $3,000 per-item cap. <a href="/reviews/american-home-shield">American Home Shield</a> offers the highest caps and broadest top-tier coverage, including permits and code upgrades. <a href="/reviews/select-home-warranty">Select</a> is the lowest-cost option but has low per-item caps. Compare caps and exclusions, not just price - see the <a href="/">full rankings</a>.</p>`,
   },
   {
     heading: "Can I buy a home warranty at any time?",

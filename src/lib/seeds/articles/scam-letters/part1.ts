@@ -44,7 +44,7 @@ export const part1: ArticleSection[] = [
   },
   {
     heading: "Are home warranty scam letters illegal?",
-    body: `<p>It depends on what's behind them. Regulators describe two kinds of operations:</p>
+    body: `<p>Many are legal but deceptive marketing, and some are outright fraud; both can break consumer protection laws. Regulators describe two kinds of operations:</p>
 <ul>
 <li><strong>Deceptive marketing for real products.</strong> Many letters are lead generation for companies that do sell home service contracts. The FTC calls the official-looking mailer "a scare tactic" to get you to call; when you do, you reach someone selling an extended warranty or service contract. The product may be real, but the way it's sold misleads.</li>
 <li><strong>Outright fraud.</strong> Some senders collect a "renewal fee" for coverage that doesn't exist, or sell contracts from unlicensed companies that never pay claims.</li>
