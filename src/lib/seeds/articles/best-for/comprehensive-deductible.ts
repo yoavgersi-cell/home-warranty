@@ -25,7 +25,7 @@ export const mostComprehensive: ArticleData = {
     {
       heading: "What is the most comprehensive home warranty?",
       body: `<div class="qa"><strong>Quick answer</strong>The most comprehensive nationwide home warranty plan we track is <a href="/reviews/american-home-shield">American Home Shield ShieldPlatinum</a>. It covers systems and appliances with HVAC coverage up to $5,000 per system, appliances up to $4,000 each, all AC refrigerant costs, roof leak repair up to $1,000, permits and code-related modifications up to $250 each per term, and an annual HVAC tune-up. Where it's sold, <a href="/reviews/first-american">First American Premium</a> rivals it, with no water heater limit (per NerdWallet), 100% refrigerant coverage, luxury appliances and the full garage door system.</div>
-<p>Every company markets its top tier as "comprehensive." But a plan that lists 30 covered items with $500 caps protects you less than a plan that lists 23 items with $4,000 caps. This guide compares each company's most complete plan on what actually decides your payout: caps, extras and the exclusions that drive denials.</p>`,
+<p>For a national ranking, see the <a href="/articles/best-home-warranty-companies-compared">best home warranty companies of 2026</a>. Every company markets its top tier as "comprehensive." But a plan that lists 30 covered items with $500 caps protects you less than a plan that lists 23 items with $4,000 caps. This guide compares each company's most complete plan on what actually decides your payout: caps, extras and the exclusions that drive denials.</p>`,
     },
     {
       heading: "Top-tier plans compared",

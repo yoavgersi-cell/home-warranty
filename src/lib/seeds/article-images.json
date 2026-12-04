@@ -262,5 +262,13 @@
     "height": 864,
     "model": "gpt-image-2",
     "generatedAt": "2026-12-03"
+  },
+  "best-home-warranty-companies-compared": {
+    "image": "/article-images/best-home-warranty-companies-compared.webp",
+    "imageAlt": "Modern kitchen with stainless steel appliances next to a utility closet housing a water heater and HVAC system.",
+    "width": 1536,
+    "height": 864,
+    "model": "gpt-image-2",
+    "generatedAt": "2026-12-04"
   }
 }

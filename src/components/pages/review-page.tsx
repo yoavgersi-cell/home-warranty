@@ -616,6 +616,31 @@ export async function ReviewPageView({ slug, ctx }: { slug: string; ctx: SiteCon
               ))}
             </div>
           )}
+          {review.pricingPlans && review.pricingPlans.length > 0 && (
+            // Plain comparison table of the same plans: easy to scan, and the
+            // format search engines and AI answers extract most reliably.
+            <div className="mb-5 overflow-x-auto rounded-xl border border-gray-200">
+              <table className="w-full min-w-[480px] text-left text-[13.5px]">
+                <caption className="sr-only">{provider.name} plans and prices</caption>
+                <thead className="bg-gray-50 text-[12px] uppercase tracking-wide text-gray-500">
+                  <tr>
+                    <th scope="col" className="px-4 py-2.5 font-semibold">Plan</th>
+                    <th scope="col" className="px-4 py-2.5 font-semibold">What it covers</th>
+                    <th scope="col" className="px-4 py-2.5 font-semibold">Price</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-gray-100 text-gray-700">
+                  {review.pricingPlans.map((plan) => (
+                    <tr key={plan.name}>
+                      <th scope="row" className="px-4 py-2.5 font-semibold text-[#191919]">{plan.name}</th>
+                      <td className="px-4 py-2.5">{plan.medication}</td>
+                      <td className="whitespace-nowrap px-4 py-2.5">{plan.price}{plan.unit ?? ""}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
           <ReadableProse text={review.pricingSummary} paragraphClassName="text-[15px] leading-[1.75] text-gray-600" />
         </Section>
 
