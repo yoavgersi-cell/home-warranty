@@ -11,6 +11,7 @@ import { olderHomesGuide } from "./articles/older-homes";
 import { coverageLimitsGuide } from "./articles/coverage-limits";
 import { scamLettersGuide } from "./articles/scam-letters";
 import { hvacGuide } from "./articles/hvac";
+import { bestCompaniesGuide } from "./articles/best-companies";
 import { waitingPeriodGuide } from "./articles/waiting-period";
 import { worthItGuide } from "./articles/worth-it";
 import { costGuide } from "./articles/cost";
@@ -1061,7 +1062,7 @@ export const homeWarrantyConfig: SiteConfig = {
       pricingPlans: [
         {
           name: "ShieldSilver",
-          medication: "14 home systems - heating, cooling, plumbing, electrical, water heater and more",
+          medication: "Home systems - heating, cooling, ductwork, plumbing, electrical, water heater and more",
           price: "~$30-$40",
           unit: "/mo",
           cadence: "Reported",
@@ -1085,7 +1086,7 @@ export const homeWarrantyConfig: SiteConfig = {
         },
       ],
       treatmentOptions: [
-        "ShieldSilver - 14 home systems",
+        "ShieldSilver - home systems",
         "ShieldGold - systems plus kitchen and laundry appliances",
         "ShieldPlatinum - adds roof leak repair, HVAC tune-up, permits and code violations",
         "Add-ons - pool/spa, well pump, septic pump, guest unit, electronics and more",
@@ -1407,6 +1408,7 @@ export const homeWarrantyConfig: SiteConfig = {
   battles,
 
   articles: [
+    bestCompaniesGuide,
     homeWarrantyGuide,
     claimDeniedGuide,
     coverageGuide,
@@ -1523,7 +1525,7 @@ export const homeWarrantyConfig: SiteConfig = {
         },
         {
           heading: "How do I choose a home warranty company?",
-          body: `<p>Compare the coverage limits on your most expensive items first (usually HVAC), then the exclusions, service fee, availability in your state and price. Read the sample contract for your state before buying, and check complaint records. Our <a href="/">home warranty rankings</a> compare seven companies; for most homeowners who want simple, moderately priced coverage, <a href="/reviews/choice-home-warranty">Choice Home Warranty</a> is our featured pick, and <a href="/reviews/american-home-shield">American Home Shield</a> and <a href="/reviews/first-american">First American</a> offer higher limits. Be wary of "final notice" letters about warranties - see our <a href="/articles/home-warranty-scam-letters">scam letter guide</a>.</p><p class="cta-row"><a href="/articles/home-warranty-guide">→ Read the complete home warranty guide</a></p>`,
+          body: `<p>Compare the coverage limits on your most expensive items first (usually HVAC), then the exclusions, service fee, availability in your state and price. Read the sample contract for your state before buying, and check complaint records. Our <a href="/articles/best-home-warranty-companies-compared">comparison of the best home warranty companies</a> ranks seven companies; for most homeowners who want simple, moderately priced coverage, <a href="/reviews/choice-home-warranty">Choice Home Warranty</a> is our featured pick, and <a href="/reviews/american-home-shield">American Home Shield</a> and <a href="/reviews/first-american">First American</a> offer higher limits. Be wary of "final notice" letters about warranties - see our <a href="/articles/home-warranty-scam-letters">scam letter guide</a>.</p><p class="cta-row"><a href="/articles/home-warranty-guide">→ Read the complete home warranty guide</a></p>`,
         },
         {
           heading: "Sources",
@@ -1540,39 +1542,81 @@ export const homeWarrantyConfig: SiteConfig = {
       slug: "how-to-file-a-home-warranty-claim",
       title: "How to File a Home Warranty Claim: Step by Step",
       description:
-        "How to file a home warranty claim, what happens after, what to do if it's denied, and tips to get a faster, fuller payout.",
+        "How to file a home warranty claim in 7 steps: what to have ready, what it costs, how long it takes, what happens after, and what to do if it's denied.",
       category: "Claims",
-      readTime: "5 min read",
+      readTime: "9 min read",
       publishedAt: "2026-10-12",
-      updatedAt: "2026-10-12",
+      updatedAt: "2026-12-04",
       heroColor: "#FFF3EA",
       author: AUTHOR,
       keyTakeaways: [
-        "File as soon as a covered item stops working - online, in the app or by phone.",
-        "You'll pay the service call fee when the technician visits.",
-        "Don't hire your own contractor or pay for repairs without approval.",
-        "If denied, get the reason in writing and escalate.",
+        "File as soon as a covered item stops working - online, in the app or by phone - and never hire your own contractor first.",
+        "You'll pay a service fee (about $65-$150) when the technician visits; service usually starts within 24-48 hours.",
+        "The company decides whether to repair, replace or pay cash, up to the plan's limit; you pay anything above the limit or excluded.",
+        "If a claim is denied, get the reason and the contract clause in writing, then escalate to a supervisor and your state regulator.",
       ],
       sections: [
         {
-          heading: "Step 1: Check your contract",
-          body: `<div class="qa"><strong>Quick answer</strong>To file a home warranty claim, confirm the item is covered and that you're past the waiting period, file online or by phone as soon as the problem starts, pay the service fee when the technician visits, and let the company decide whether to repair, replace or pay cash. Don't hire your own contractor first - unauthorized repairs are a common reason claims are denied.</div><p>Confirm the item is covered by your plan, note the cap, and check that you're past any waiting period.</p>`,
+          heading: "How do I file a home warranty claim?",
+          body: `<div class="qa"><strong>Quick answer</strong>To file a home warranty claim, confirm the item is covered and you're past the waiting period, file online, in the app or by phone as soon as the problem starts, pay the service fee when the technician visits, and let the company decide whether to repair, replace or pay cash. Don't hire your own contractor first - unauthorized repairs are a common reason claims are denied.</div>
+<ol>
+<li><strong>Stop using the item</strong> if it's unsafe (gas smell, sparking, flooding) and handle the emergency first.</li>
+<li><strong>Check your contract</strong> for coverage, limits and the waiting period.</li>
+<li><strong>Gather your details</strong>: contract number, item make, model and age, and a description of the problem.</li>
+<li><strong>File the claim</strong> online, in the app or by phone.</li>
+<li><strong>Schedule the technician</strong> the company assigns, and pay the service fee at the visit.</li>
+<li><strong>Get the decision</strong>: repair, replacement, cash offer or denial - ideally in writing.</li>
+<li><strong>Keep records</strong> of every call, work order and receipt.</li>
+</ol>`,
         },
         {
-          heading: "Step 2: File the claim",
-          body: `<p>File online, in the company's app or by phone. Describe the problem clearly and include the make, model and age of the item if you know them. Most major companies accept claims around the clock.</p>`,
+          heading: "What do I need before filing a claim?",
+          body: `<table>
+<thead><tr><th>Have ready</th><th>Why it matters</th></tr></thead>
+<tbody>
+<tr><td>Contract or account number</td><td>Speeds up the claim and confirms your plan</td></tr>
+<tr><td>Item make, model and approximate age</td><td>Helps the company assign the right contractor and order parts</td></tr>
+<tr><td>A clear description of the symptoms and when they started</td><td>Shows the failure is new, not pre-existing</td></tr>
+<tr><td>Photos or a short video</td><td>Documents the condition before anyone touches it</td></tr>
+<tr><td>Maintenance records (HVAC tune-ups, water heater flushes)</td><td>Your best defense against a "lack of maintenance" denial</td></tr>
+</tbody>
+</table>`,
         },
         {
-          heading: "Step 3: The technician visit",
-          body: `<p>The company assigns a contractor, who contacts you to schedule. You pay the service call fee at the visit. The technician diagnoses the problem and reports to the warranty company, which decides coverage.</p>`,
+          heading: "How much does it cost to file a home warranty claim?",
+          body: `<p>You pay the service fee - commonly about $65-$150 - per claim or visit, plus any costs the plan doesn't cover, such as amounts above the item's limit, refrigerant beyond a per-pound cap, or code upgrades. Some companies charge the fee even if the claim is denied. See our <a href="/articles/best-home-warranty-no-deductible">service fee guide</a> and <a href="/articles/home-warranty-coverage-limits">coverage limits comparison</a>.</p>`,
         },
         {
-          heading: "Step 4: Repair, replacement or cash-out",
-          body: `<p>Covered items are repaired up to the cap, replaced if repair isn't practical, or the company may offer cash. If parts are on backorder, ask for a timeline in writing.</p>`,
+          heading: "How long does a home warranty claim take?",
+          body: `<p>Usually 24-48 hours to schedule a technician for a standard request, with faster handling promised for emergencies such as no heat in winter or no AC in extreme heat. Repairs can take longer if parts are on backorder, and replacements often take a week or more. Texas requires residential service contracts to state that service normally begins within 48 hours. If a repair stalls, ask for a written timeline and escalate.</p>`,
         },
         {
-          heading: "What should you do if your home warranty claim is denied?",
-          body: `<p>Ask for the reason and the contract clause in writing, provide maintenance records if relevant, and escalate to a supervisor. If you still disagree, you can file a complaint with your state's regulator or attorney general. Read <a href="/articles/home-warranty-claim-denied">why claims get denied</a> to avoid common pitfalls.</p><p class="cta-row"><a href="/articles/home-warranty-guide">→ Read the complete home warranty guide</a></p>${DISCLAIMER}`,
+          heading: "What happens during the technician visit?",
+          body: `<p>The company assigns a contractor from its network, who contacts you to schedule. At the visit you pay the service fee, and the technician diagnoses the problem and reports to the warranty company, which decides coverage. Ask the technician to note the cause of failure and the item's condition on the work order - that record matters if coverage is disputed.</p>`,
+        },
+        {
+          heading: "Will the company repair, replace or pay cash?",
+          body: `<p>The company chooses. It usually repairs first, replaces when repair isn't practical, and sometimes offers cash instead - often at its own cost, not retail. Replacements are with an item of similar features and efficiency, not necessarily the same brand. Before accepting cash, ask how the amount was calculated and read any check endorsement, which may close the claim. Our <a href="/articles/home-warranty-coverage-limits">coverage limits guide</a> compares how each company values cash payouts.</p>`,
+        },
+        {
+          heading: "Can I use my own contractor?",
+          body: `<p>Usually only with the company's approval before work starts. Some plans allow you to choose your own licensed contractor and reimburse you up to a set amount; others require their network. Paying for a repair first and asking to be reimbursed later is one of the most common reasons claims are denied.</p>`,
+        },
+        {
+          heading: "What should I do if my home warranty claim is denied?",
+          body: `<p>Ask for the reason and the exact contract clause in writing, then respond with evidence - maintenance records, photos, a second opinion from an independent contractor. Escalate to a supervisor or the company's claims review team. If you still disagree, file a complaint with your state's home warranty regulator or attorney general and the Better Business Bureau. Our <a href="/articles/home-warranty-claim-denied">claim denial guide</a> has a full appeal plan and the 10 most common denial reasons.</p>`,
+        },
+        {
+          heading: "Tips for a faster, fuller payout",
+          body: `<ul>
+<li>File as soon as you notice a problem - waiting can turn a covered failure into "secondary damage" or a pre-existing condition.</li>
+<li>Keep annual maintenance receipts, especially for HVAC.</li>
+<li>Be present for the visit and ask the technician to document the cause.</li>
+<li>Get every decision, cash offer and timeline in writing.</li>
+<li>Know your limits before the visit so you can budget for any overage.</li>
+<li>Escalate politely but quickly if scheduling stalls past 48 hours.</li>
+</ul>
+<p class="cta-row"><a href="/articles/home-warranty-guide">→ Read the complete home warranty guide</a></p>${DISCLAIMER}`,
         },
       ],
     },
@@ -1666,42 +1710,6 @@ export const homeWarrantyConfig: SiteConfig = {
         {
           heading: "Sources",
           body: `<p>American Home Shield plan pages (ShieldSilver, ShieldGold, ShieldPlatinum), coverage pages and real estate plan pages; NerdWallet, Forbes Advisor and This Old House reviews (2025-2026); Angi 2026 cost guides for AC replacement costs. Prices are reported ranges; confirm current pricing and the sample agreement for your state before buying.</p>${DISCLAIMER}`,
-        },
-      ],
-    },
-    {
-      slug: "select-home-warranty-cost",
-      title: "Select Home Warranty Cost: Plans, Promos and Fine Print",
-      description:
-        "What Select Home Warranty really costs - plan prices, service fees, promotions that require annual payment, add-ons and coverage caps.",
-      category: "Costs",
-      readTime: "5 min read",
-      publishedAt: "2026-10-12",
-      updatedAt: "2026-10-12",
-      heroColor: "#FFF3EA",
-      author: AUTHOR,
-      keyTakeaways: [
-        "Select's plans are reported at roughly $36-$64 a month before promotions.",
-        "Promotions like free months and $150 off typically require paying annually.",
-        "The service fee is usually about $60-$75, and the terms list a $75 cancellation fee.",
-        "Per-item caps around $500 are the main trade-off for the low price.",
-      ],
-      sections: [
-        {
-          heading: "How much does Select Home Warranty cost?",
-          body: `<div class="qa"><strong>Quick answer</strong>Select Home Warranty's plans are reported at roughly $36-$64 a month before promotions, or about $480-$525 a year with promotions applied, plus a service fee of about $60-$75 per claim. The trade-off for the low price is low caps - about $500 per item for many appliances and systems, according to third-party reviews.</div><p>Select's Bronze Care (appliances), Gold Care (systems) and Platinum Care (both) are reported at roughly $36-$64 a month before promotions, and around $480-$525 a year with promotions applied.</p>`,
-        },
-        {
-          heading: "Promotions",
-          body: `<p>Select commonly advertises "$150 off + 2 months free + free roof coverage." The free months typically apply when you pay for the year upfront, so compare the annual total rather than the headline.</p>`,
-        },
-        {
-          heading: "Service fee and add-ons",
-          body: `<p>The service fee is typically about $60-$75. Reported add-on prices include pool (~$8.33/mo), spa (~$5.83), septic (~$5.83) and well pump (~$3.33). Select's terms list a $75 cancellation fee.</p>`,
-        },
-        {
-          heading: "What are Select Home Warranty's coverage caps?",
-          body: `<p>Third-party reviews report caps of about $500 per item for many appliances, plumbing and electrical repairs, and about $3,000 per term for HVAC. That's the key trade-off. Compare with <a href="/choice-home-warranty-vs-select-home-warranty">Choice vs Select</a> or read the full <a href="/reviews/select-home-warranty">Select review</a>.</p><p class="cta-row"><a href="/articles/home-warranty-guide">→ Read the complete home warranty guide</a></p>${DISCLAIMER}`,
         },
       ],
     },
