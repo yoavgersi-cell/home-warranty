@@ -751,9 +751,17 @@ const battles: BattleData[] = [
     ],
     features: features("home-warranty-of-america", "home-service-club", { caps: "provider1", states: "provider1" }),
     updatedAt: UPDATED,
-  },  // ───── Added Dec 2026: the remaining matchups among the seven companies we
-  // track, so every pair has a comparison page. Facts mirror FACTS above, our
-  // reviews and the coverage-limits / HVAC guides (Nov-Dec 2026).
+  },];
+
+/**
+ * Comparison pages written but not yet published. They are released two a
+ * week (move the first two entries into `battles` above, set updatedAt to the
+ * release date) so new pages reach Google gradually rather than all at once.
+ * Exported so it isn't flagged as unused; nothing renders it.
+ */
+export const battleQueue: BattleData[] = [
+  // Remaining matchups among our seven companies. Facts mirror FACTS above,
+  // our reviews and the coverage-limits / HVAC guides (Nov-Dec 2026).
   {
     slug: "american-home-shield-vs-home-warranty-of-america",
     provider1Id: "american-home-shield",
