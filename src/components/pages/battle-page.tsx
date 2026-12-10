@@ -193,7 +193,7 @@ function ReadMoreProse({ text, label, visibleSentences = 2 }: { text: string; la
       <details className="group mt-1.5">
         <summary className="inline-flex cursor-pointer list-none items-center gap-1 text-[14px] font-semibold text-[#B4500B] hover:underline [&::-webkit-details-marker]:hidden">
           {label}
-          <span className="text-[11px] transition-transform group-open:rotate-180">▾</span>
+          <span className="text-[12px] transition-transform group-open:rotate-180">▾</span>
         </summary>
         <ReadableProse text={rest} className="mt-2" paragraphClassName="text-[15px] leading-[1.85] text-gray-600" />
       </details>
@@ -540,11 +540,13 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
           {verdictWinner && verdictRunnerUp && shortAnswerReason && (
             <div className="mb-8 max-w-[820px] overflow-hidden rounded-2xl border border-[#F08A3C]/20 bg-white shadow-sm">
               <div className="flex items-center justify-between gap-3 border-b border-gray-100 bg-[#FFF4EC] px-5 py-3 sm:px-6">
-                <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-[#B4500B]">
-                  The verdict
-                </p>
+                {/* Phrased as the question searchers ask, so answer engines can
+                    lift this box as the direct answer to "which is better". */}
+                <h2 className="text-[13px] font-bold text-[#B4500B] sm:text-[14px]">
+                  Which is better: {matchupLabel.replace(/ vs\.? /, " or ")}?
+                </h2>
                 {showShortAnswerScores && (
-                  <span className="flex items-center gap-1.5 whitespace-nowrap rounded-full bg-white px-2.5 py-1 text-[11.5px] font-bold text-[#B4500B] shadow-sm ring-1 ring-[#F08A3C]/15">
+                  <span className="flex items-center gap-1.5 whitespace-nowrap rounded-full bg-white px-2.5 py-1 text-[12px] font-bold text-[#B4500B] shadow-sm ring-1 ring-[#F08A3C]/15">
                     <Star className="h-3.5 w-3.5 fill-[#FDB515] text-[#FDB515]" strokeWidth={0} />
                     {winnerScore}/10 vs {runnerUpScore}/10
                   </span>
@@ -607,7 +609,7 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
               <table className="w-full table-fixed border-collapse text-left">
                 <thead>
                   <tr className="border-b-2 border-gray-200 bg-gray-50/80">
-                    <th className="w-[26%] py-3 pl-4 pr-2 text-[11px] font-bold uppercase tracking-[0.06em] text-gray-500 sm:w-[22%] sm:py-3.5 sm:text-[12px]">
+                    <th className="w-[26%] py-3 pl-4 pr-2 text-[12px] font-bold uppercase tracking-[0.06em] text-gray-500 sm:w-[22%] sm:py-3.5 sm:text-[12px]">
                       At a glance
                     </th>
                     <th className="py-3 px-2 text-[13px] font-bold text-[#191919] sm:py-3.5 sm:px-3 sm:text-[15px]">{p1.name}</th>
@@ -617,9 +619,9 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
                 <tbody>
                   {quickRows.map((row, i) => (
                     <tr key={i} className="border-b border-gray-100 align-top last:border-0">
-                      <td className="py-3 pl-4 pr-2 text-[12.5px] font-semibold leading-snug text-gray-500 sm:py-3.5 sm:text-[13.5px]">
+                      <th scope="row" className="text-left py-3 pl-4 pr-2 text-[12.5px] font-semibold leading-snug text-gray-500 sm:py-3.5 sm:text-[13.5px]">
                         {row.label}
-                      </td>
+                      </th>
                       {/* break-words: slash-joined values (e.g. medication lists)
                           have no natural break points and would clip on mobile */}
                       <td className="break-words py-3 px-2 text-[12.5px] leading-snug text-[#191919] sm:py-3.5 sm:px-3 sm:text-[14px]">{row.v1}</td>
@@ -697,7 +699,7 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
                   providerSlug={provider.id}
                   pageType="battle"
                   sourceFlow="battle_page"
-                  className="mt-auto flex h-[44px] w-full items-center justify-center gap-1.5 rounded-xl bg-[#F08A3C] text-[14px] font-bold text-white transition-colors hover:bg-[#DE7429]"
+                  className="mt-auto flex h-[44px] w-full items-center justify-center gap-1.5 rounded-xl bg-[#B4500B] text-[14px] font-bold text-white transition-colors hover:bg-[#9A4309]"
                 >
                   Visit {provider.name}
                   <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.5} />
@@ -770,7 +772,7 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
                           providerSlug={provider.id}
                           pageType="battle"
                           sourceFlow="battle_page"
-                          className="inline-flex h-[42px] items-center justify-center gap-1.5 rounded-xl bg-[#F08A3C] px-5 text-[14px] font-bold text-white transition-colors hover:bg-[#DE7429]"
+                          className="inline-flex h-[42px] items-center justify-center gap-1.5 rounded-xl bg-[#B4500B] px-5 text-[14px] font-bold text-white transition-colors hover:bg-[#9A4309]"
                         >
                           Visit {provider.name}
                           <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.5} />
@@ -860,7 +862,7 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
                                   {plan.unit && <span className="text-[12px] text-gray-500">{plan.unit}</span>}
                                 </div>
                                 {plan.cadence && (
-                                  <p className="mt-1 text-[11px] font-semibold uppercase tracking-wide text-gray-500">
+                                  <p className="mt-1 text-[12px] font-semibold uppercase tracking-wide text-gray-500">
                                     {plan.cadence}
                                   </p>
                                 )}
@@ -952,7 +954,7 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
                         providerSlug={provider.id}
                         pageType="battle"
                         sourceFlow="battle_page"
-                        className="flex h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[#F08A3C] text-[15px] font-bold text-white transition-colors hover:bg-[#DE7429]"
+                        className="flex h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[#B4500B] text-[15px] font-bold text-white transition-colors hover:bg-[#9A4309]"
                       >
                         Get started with {provider.name}
                         <ArrowRight className="h-4 w-4" strokeWidth={2.5} />
@@ -980,7 +982,7 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
                 <table className="w-full min-w-[520px] border-collapse text-left">
                   <thead>
                     <tr className="border-b-2 border-gray-200 bg-gray-50/80">
-                      <th className="w-[34%] px-4 py-3.5 text-[11px] font-bold uppercase tracking-[0.07em] text-gray-500" />
+                      <th className="w-[34%] px-4 py-3.5 text-[12px] font-bold uppercase tracking-[0.07em] text-gray-500" />
                       <th className="px-4 py-3.5 text-[14px] font-bold text-[#191919]">{p1.name}</th>
                       <th className="px-4 py-3.5 text-[14px] font-bold text-[#191919]">{p2.name}</th>
                     </tr>
@@ -1031,7 +1033,9 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
               <table className="w-full table-fixed border-collapse text-left">
                 <thead>
                   <tr className="border-b border-gray-300">
-                    <th className="w-[32%] py-3 pr-2 align-bottom" />
+                    <th scope="col" className="w-[32%] py-3 pr-2 align-bottom">
+                      <span className="sr-only">Feature</span>
+                    </th>
                     <th className="w-[34%] py-3 px-2 align-bottom text-[13px] font-bold text-[#191919] sm:px-3 sm:text-[15px]">
                       {p1.name}
                     </th>
@@ -1050,13 +1054,14 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
                     const value = `${same ? "text-gray-500" : "text-[#191919]"} ${bestFor ? "font-semibold" : "font-normal"}`;
                     return (
                       <tr key={i} className="border-b border-gray-100 align-top">
-                        <td
-                          className={`py-3 pr-2 text-[12.5px] leading-snug sm:py-3.5 sm:text-[14px] ${
+                        <th
+                          scope="row"
+                          className={`text-left py-3 pr-2 text-[12.5px] leading-snug sm:py-3.5 sm:text-[14px] ${
                             bestFor ? "font-semibold text-[#191919]" : "font-medium text-gray-500"
                           }`}
                         >
                           {row.feature}
-                        </td>
+                        </th>
                         <td className={`py-3 px-2 text-[12.5px] leading-snug sm:py-3.5 sm:px-3 sm:text-[14.5px] ${value}`}>
                           {row.provider1Value}
                         </td>
@@ -1219,7 +1224,7 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
                       <div className="flex flex-wrap items-center gap-2 text-[13px] font-bold text-[#191919]">
                         {t.names.map((name, ni) => (
                           <Fragment key={ni}>
-                            {ni > 0 && <span className="text-[11px] font-extrabold text-gray-500">VS</span>}
+                            {ni > 0 && <span className="text-[12px] font-extrabold text-gray-500">VS</span>}
                             <span>{name}</span>
                           </Fragment>
                         ))}
@@ -1241,7 +1246,7 @@ export async function BattlePageView({ slug, ctx }: { slug: string; ctx: SiteCon
                   >
                     <div className="flex items-center gap-2 text-[13px] font-bold text-[#191919]">
                       <span>{bp1.name}</span>
-                      <span className="text-[11px] font-extrabold text-gray-500">VS</span>
+                      <span className="text-[12px] font-extrabold text-gray-500">VS</span>
                       <span>{bp2.name}</span>
                     </div>
                     <span className="ml-auto inline-flex items-center gap-1 text-[13px] font-semibold text-[#B4500B] group-hover:underline">

@@ -42,7 +42,7 @@ export function ComparisonCard({ product, hideRank, pageType = "listing", source
 
       {/* Badge (e.g. "Our Most Popular") */}
       {!hideRank && product.badge && (
-        <div className="absolute left-[34px] top-0 z-10 flex h-[28px] items-center rounded-br-lg bg-[#EBA51E] px-3 text-[11px] font-bold tracking-wide text-[#3A2A06] uppercase">
+        <div className="absolute left-[34px] top-0 z-10 flex h-[28px] items-center rounded-br-lg bg-[#EBA51E] px-3 text-[12px] font-bold tracking-wide text-[#3A2A06] uppercase">
           {product.badge}
         </div>
       )}
@@ -77,7 +77,7 @@ export function ComparisonCard({ product, hideRank, pageType = "listing", source
               </li>
             ))}
             {product.highlights[3] && (
-              <li className="mt-2 inline-flex items-center gap-1.5 whitespace-nowrap rounded-md bg-[#F5A623] px-2.5 py-1 text-[11.5px] font-bold leading-[1.3] text-[#3A2A06]">
+              <li className="mt-2 inline-flex items-center gap-1.5 whitespace-nowrap rounded-md bg-[#F5A623] px-2.5 py-1 text-[12px] font-bold leading-[1.3] text-[#3A2A06]">
                 <Star className="h-3.5 w-3.5 shrink-0 fill-[#3A2A06] text-[#3A2A06]" strokeWidth={2} />
                 {product.highlights[3]}
               </li>
@@ -97,7 +97,7 @@ export function ComparisonCard({ product, hideRank, pageType = "listing", source
               position={product.rank}
               pageType={pageType}
               sourceFlow={sourceFlow}
-              className="flex h-[42px] w-full items-center justify-center gap-2 rounded-lg bg-[#F08A3C] text-[15px] font-bold text-white transition-colors hover:bg-[#DE7429]"
+              className="flex h-[42px] w-full items-center justify-center gap-2 rounded-lg bg-[#B4500B] text-[15px] font-bold text-white transition-colors hover:bg-[#9A4309]"
             >
               Visit Site
               {arrowSvg}
@@ -157,7 +157,7 @@ export function ComparisonCard({ product, hideRank, pageType = "listing", source
           position={product.rank}
           pageType={pageType}
           sourceFlow={sourceFlow}
-          className="mt-5 flex h-[48px] w-full items-center justify-center gap-2 rounded-lg bg-[#F08A3C] text-[16px] font-bold text-white transition-colors hover:bg-[#DE7429]"
+          className="mt-5 flex h-[48px] w-full items-center justify-center gap-2 rounded-lg bg-[#B4500B] text-[16px] font-bold text-white transition-colors hover:bg-[#9A4309]"
         >
           Visit Site
           {arrowSvg}

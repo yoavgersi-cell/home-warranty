@@ -79,7 +79,7 @@ export function WinnerTugMeter({
 
         {/* Verdict + CTA */}
         <div className="min-w-0 flex-1">
-          <p className="text-[11.5px] font-bold uppercase tracking-[0.09em] text-gray-500">
+          <p className="text-[12px] font-bold uppercase tracking-[0.09em] text-gray-500">
             Who we&rsquo;d pick
           </p>
 
@@ -113,7 +113,7 @@ export function WinnerTugMeter({
               providerSlug={winnerSlug}
               pageType="battle"
               sourceFlow="battle_page"
-              className="inline-flex h-[46px] items-center justify-center gap-2 rounded-xl bg-[#F08A3C] px-6 text-[14px] font-bold text-white transition-colors hover:bg-[#DE7429]"
+              className="inline-flex h-[46px] items-center justify-center gap-2 rounded-xl bg-[#B4500B] px-6 text-[14px] font-bold text-white transition-colors hover:bg-[#9A4309]"
             >
               Visit {winnerName}
               <ArrowRight className="h-4 w-4" strokeWidth={2.5} />
@@ -122,7 +122,7 @@ export function WinnerTugMeter({
 
           {/* Sources */}
           <div
-            className={`mt-5 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 border-t border-gray-100 pt-3.5 text-[11px] text-gray-500 transition-opacity delay-150 duration-500 sm:justify-start ${
+            className={`mt-5 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 border-t border-gray-100 pt-3.5 text-[12px] text-gray-500 transition-opacity delay-150 duration-500 sm:justify-start ${
               revealed ? "opacity-100" : "opacity-0"
             }`}
           >
