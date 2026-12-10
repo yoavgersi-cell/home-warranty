@@ -30,7 +30,7 @@ export function ExpertByline({
     <Link href={href} className={`group inline-flex items-center ${compact ? "gap-2" : "gap-2.5"}`}>
       <span
         className={`flex shrink-0 items-center justify-center overflow-hidden rounded-full bg-[#F08A3C]/10 font-bold text-[#B4500B] ${
-          compact ? "h-7 w-7 text-[11px]" : "h-9 w-9 text-[12px]"
+          compact ? "h-7 w-7 text-[12px]" : "h-9 w-9 text-[12px]"
         }`}
       >
         {expert.avatar ? (

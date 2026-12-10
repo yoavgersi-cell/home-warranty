@@ -448,7 +448,7 @@ export async function ReviewPageView({ slug, ctx }: { slug: string; ctx: SiteCon
               providerSlug={provider.id}
               pageType="review"
               sourceFlow="provider_review"
-              className="flex h-[44px] items-center justify-center gap-2 rounded-lg bg-[#F08A3C] px-6 text-[14px] font-bold text-white transition-colors hover:bg-[#DE7429] sm:shrink-0"
+              className="flex h-[44px] items-center justify-center gap-2 rounded-lg bg-[#B4500B] px-6 text-[14px] font-bold text-white transition-colors hover:bg-[#9A4309] sm:shrink-0"
             >
               Visit {provider.name}
               <ArrowRight className="h-4 w-4" strokeWidth={2.5} />
@@ -490,7 +490,7 @@ export async function ReviewPageView({ slug, ctx }: { slug: string; ctx: SiteCon
             it" doesn't hide at the bottom of the page. */}
         {review.finalVerdict && (
           <div className="mb-8 rounded-2xl border border-[#F08A3C]/20 bg-white p-5 shadow-sm sm:p-6">
-            <p className="mb-2 text-[12px] font-bold uppercase tracking-[0.07em] text-[#B4500B]">The bottom line</p>
+            <h2 className="mb-2 text-[14px] font-bold text-[#B4500B]">Is {provider.name} worth it? The bottom line</h2>
             <ReadableProse text={review.finalVerdict} paragraphClassName="text-[15px] leading-[1.8] text-gray-800" />
           </div>
         )}
@@ -584,7 +584,7 @@ export async function ReviewPageView({ slug, ctx }: { slug: string; ctx: SiteCon
                   <div className="flex items-center justify-between gap-2">
                     <h4 className="text-[15px] font-bold text-[#191919]">{plan.name}</h4>
                     {plan.cadence && (
-                      <span className="rounded-full bg-[#F08A3C]/10 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-[#B4500B]">
+                      <span className="rounded-full bg-[#F08A3C]/10 px-2.5 py-0.5 text-[12px] font-semibold uppercase tracking-wide text-[#B4500B]">
                         {plan.cadence}
                       </span>
                     )}
@@ -598,7 +598,7 @@ export async function ReviewPageView({ slug, ctx }: { slug: string; ctx: SiteCon
                     )}
                   </div>
                   {plan.regularPrice && (
-                    <span className="mt-2 inline-block rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-bold text-emerald-700">
+                    <span className="mt-2 inline-block rounded-full bg-emerald-50 px-2.5 py-0.5 text-[12px] font-bold text-emerald-700">
                       Sale price
                     </span>
                   )}
@@ -616,6 +616,31 @@ export async function ReviewPageView({ slug, ctx }: { slug: string; ctx: SiteCon
               ))}
             </div>
           )}
+          {review.pricingPlans && review.pricingPlans.length > 0 && (
+            // Plain comparison table of the same plans: easy to scan, and the
+            // format search engines and AI answers extract most reliably.
+            <div className="mb-5 overflow-x-auto rounded-xl border border-gray-200">
+              <table className="w-full min-w-[480px] text-left text-[13.5px]">
+                <caption className="sr-only">{provider.name} plans and prices</caption>
+                <thead className="bg-gray-50 text-[12px] uppercase tracking-wide text-gray-500">
+                  <tr>
+                    <th scope="col" className="px-4 py-2.5 font-semibold">Plan</th>
+                    <th scope="col" className="px-4 py-2.5 font-semibold">What it covers</th>
+                    <th scope="col" className="px-4 py-2.5 font-semibold">Price</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-gray-100 text-gray-700">
+                  {review.pricingPlans.map((plan) => (
+                    <tr key={plan.name}>
+                      <th scope="row" className="px-4 py-2.5 font-semibold text-[#191919]">{plan.name}</th>
+                      <td className="px-4 py-2.5">{plan.medication}</td>
+                      <td className="whitespace-nowrap px-4 py-2.5">{plan.price}{plan.unit ?? ""}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
           <ReadableProse text={review.pricingSummary} paragraphClassName="text-[15px] leading-[1.75] text-gray-600" />
         </Section>
 
@@ -629,12 +654,12 @@ export async function ReviewPageView({ slug, ctx }: { slug: string; ctx: SiteCon
             <ol className="space-y-4">
               {review.howItWorks.map((step, i) => (
                 <li key={i} className="flex gap-4">
-                  <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#F08A3C] text-[13px] font-bold text-white">
+                  <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#B4500B] text-[13px] font-bold text-white">
                     {i + 1}
                   </div>
                   <div>
                     {step.timing && (
-                      <span className="text-[11px] font-semibold uppercase tracking-wide text-[#B4500B]">
+                      <span className="text-[12px] font-semibold uppercase tracking-wide text-[#B4500B]">
                         {step.timing}
                       </span>
                     )}
@@ -701,7 +726,7 @@ export async function ReviewPageView({ slug, ctx }: { slug: string; ctx: SiteCon
             providerSlug={provider.id}
             pageType="review"
             sourceFlow="provider_review"
-            className="inline-flex h-[44px] items-center justify-center gap-2 rounded-lg bg-[#F08A3C] px-8 text-[14px] font-bold text-white transition-colors hover:bg-[#DE7429]"
+            className="inline-flex h-[44px] items-center justify-center gap-2 rounded-lg bg-[#B4500B] px-8 text-[14px] font-bold text-white transition-colors hover:bg-[#9A4309]"
           >
             Visit {provider.name}
             <ArrowRight className="h-4 w-4" strokeWidth={2.5} />
@@ -834,7 +859,7 @@ export async function ReviewPageView({ slug, ctx }: { slug: string; ctx: SiteCon
               <span className="font-semibold text-[#191919]">The takeaway: </span>
               {REVIEW_COMMUNITY_FEEDBACK[slug].takeaway}
             </p>
-            <p className="mt-2 text-[11.5px] leading-relaxed text-gray-500">
+            <p className="mt-2 text-[12px] leading-relaxed text-gray-500">
               Excerpts from public Reddit posts, lightly trimmed; vote and comment counts shown as
               captured at the time of review. Reddit is a trademark of Reddit, Inc. and is not
               affiliated with this site.
@@ -860,7 +885,7 @@ export async function ReviewPageView({ slug, ctx }: { slug: string; ctx: SiteCon
               providerSlug={provider.id}
               pageType="review"
               sourceFlow="provider_review"
-              className="mt-5 flex h-[48px] w-full items-center justify-center gap-2 rounded-lg bg-[#F08A3C] text-[15px] font-bold text-white transition-colors hover:bg-[#DE7429] sm:w-auto sm:px-8"
+              className="mt-5 flex h-[48px] w-full items-center justify-center gap-2 rounded-lg bg-[#B4500B] text-[15px] font-bold text-white transition-colors hover:bg-[#9A4309] sm:w-auto sm:px-8"
             >
               Visit {provider.name}
               <ArrowRight className="h-4 w-4" strokeWidth={2.5} />

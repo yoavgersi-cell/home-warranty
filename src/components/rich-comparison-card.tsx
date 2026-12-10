@@ -52,7 +52,7 @@ export function RichComparisonCard({
     <article className="relative overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
       {/* Top ranked ribbon */}
       {product.badge && (
-        <div className="flex items-center gap-1.5 bg-[#F08A3C] px-5 py-1.5 text-[12px] font-bold uppercase tracking-wide text-white">
+        <div className="flex items-center gap-1.5 bg-[#B4500B] px-5 py-1.5 text-[12px] font-bold uppercase tracking-wide text-white">
           <BadgeCheck className="h-3.5 w-3.5" strokeWidth={2.5} />
           {product.badge}
         </div>
@@ -86,9 +86,9 @@ export function RichComparisonCard({
                   />
                 ))}
               </div>
-              <p className="mt-0.5 text-[10px] font-bold uppercase tracking-wide text-[#B4500B] sm:text-[11px]">{product.ratingLabel}</p>
+              <p className="mt-0.5 text-[10px] font-bold uppercase tracking-wide text-[#B4500B] sm:text-[12px]">{product.ratingLabel}</p>
             </div>
-            <div className="flex flex-col items-center justify-center rounded-lg bg-[#F08A3C] px-2.5 py-1 text-white sm:rounded-xl sm:px-3 sm:py-1.5">
+            <div className="flex flex-col items-center justify-center rounded-lg bg-[#B4500B] px-2.5 py-1 text-white sm:rounded-xl sm:px-3 sm:py-1.5">
               <span className="text-[20px] font-extrabold leading-none sm:text-[24px]">{product.rating.toFixed(1)}</span>
               <span className="mt-0.5 text-[8px] font-semibold uppercase tracking-wide text-white/70 sm:text-[9px]">out of 10</span>
             </div>
@@ -106,7 +106,7 @@ export function RichComparisonCard({
             {pills.map((p, i) => (
               <span
                 key={p}
-                className={`items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 text-[11.5px] font-semibold text-emerald-700 sm:px-3 sm:py-1 sm:text-[12px] ${
+                className={`items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 text-[12px] font-semibold text-emerald-700 sm:px-3 sm:py-1 sm:text-[12px] ${
                   i >= 2 ? "hidden sm:inline-flex" : "inline-flex"
                 }`}
               >
@@ -125,13 +125,13 @@ export function RichComparisonCard({
               <div className="rounded-xl border border-gray-100 bg-[#F7F8FA] p-3.5 sm:p-4">
                 {treatments.length > 0 && (
                   <div>
-                    <p className="text-[10.5px] font-bold uppercase tracking-wide text-gray-500 sm:text-[11px]">Treatments offered</p>
+                    <p className="text-[10.5px] font-bold uppercase tracking-wide text-gray-500 sm:text-[12px]">Treatments offered</p>
                     <p className="mt-1 text-[12.5px] leading-snug text-gray-800 line-clamp-2 sm:line-clamp-none sm:text-[13.5px]">{treatments.slice(0, 4).join(" · ")}</p>
                   </div>
                 )}
                 {startingPlan?.price && (
                   <div className={treatments.length > 0 ? "mt-2.5 border-t border-gray-200 pt-2.5 sm:mt-3 sm:pt-3" : ""}>
-                    <p className="text-[10.5px] font-bold uppercase tracking-wide text-gray-500 sm:text-[11px]">Starting price</p>
+                    <p className="text-[10.5px] font-bold uppercase tracking-wide text-gray-500 sm:text-[12px]">Starting price</p>
                     <p className="mt-1 flex items-baseline gap-2 text-gray-900">
                       {startingPlan.regularPrice && (
                         <span className="text-[13px] font-medium text-gray-500 line-through sm:text-[14px]">{startingPlan.regularPrice}</span>
@@ -140,7 +140,7 @@ export function RichComparisonCard({
                       {startingPlan.unit && <span className="text-[12.5px] font-semibold text-gray-500 sm:text-[13px]">{startingPlan.unit}</span>}
                     </p>
                     {mentionsCompounded && (
-                      <p className="mt-1.5 text-[10.5px] leading-snug text-gray-500 sm:text-[11px]">
+                      <p className="mt-1.5 text-[10.5px] leading-snug text-gray-500 sm:text-[12px]">
                         *Compounded medications are not FDA-approved.
                       </p>
                     )}
@@ -170,7 +170,7 @@ export function RichComparisonCard({
               <div className="shrink-0 leading-tight lg:text-center">
                 <span className="hidden text-[12.5px] text-gray-500 lg:block">Pricing starts at</span>
                 <p className="whitespace-nowrap text-gray-900">
-                  <span className="text-[11px] font-semibold text-gray-500 lg:hidden">from </span>
+                  <span className="text-[12px] font-semibold text-gray-500 lg:hidden">from </span>
                   <span className="text-[20px] font-extrabold text-[#191919] lg:text-[22px]">{startingPlan.price}</span>
                   {startingPlan.unit && <span className="text-[12px] font-semibold text-gray-500 lg:text-[13px]">{startingPlan.unit}</span>}
                 </p>
@@ -184,7 +184,7 @@ export function RichComparisonCard({
                 position={product.rank}
                 pageType="listing"
                 sourceFlow="main_comparison"
-                className="flex h-[48px] w-full items-center justify-center gap-1.5 rounded-xl bg-[#F08A3C] text-[15px] font-bold text-white transition-colors hover:bg-[#DE7429] sm:h-[50px]"
+                className="flex h-[48px] w-full items-center justify-center gap-1.5 rounded-xl bg-[#B4500B] text-[15px] font-bold text-white transition-colors hover:bg-[#9A4309] sm:h-[50px]"
               >
                 Visit Site
                 <ArrowUpRight className="h-4 w-4" strokeWidth={2.5} />
@@ -196,7 +196,7 @@ export function RichComparisonCard({
                 Read full review
               </Link>
               {product.trustpilotRating && (
-                <div className="mt-0.5 flex items-center justify-center gap-1.5 border-t border-gray-200 pt-2 text-[11.5px] text-gray-500">
+                <div className="mt-0.5 flex items-center justify-center gap-1.5 border-t border-gray-200 pt-2 text-[12px] text-gray-500">
                   <Star className="h-3.5 w-3.5 fill-[#00B67A] text-[#00B67A]" strokeWidth={0} />
                   <span className="font-bold text-gray-800">{product.trustpilotRating}</span>
                   <span>Trustpilot</span>

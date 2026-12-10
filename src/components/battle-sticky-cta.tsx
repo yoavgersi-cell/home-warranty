@@ -75,7 +75,7 @@ export function BattleStickyCta({
                 <div key={p.id} className="min-w-0">
                   {recommendedId != null && (
                     <p
-                      className={`mb-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] ${
+                      className={`mb-1 text-center text-[12px] font-bold uppercase tracking-[0.08em] ${
                         isPick ? "text-[#B4500B]" : "text-transparent"
                       }`}
                     >
@@ -91,7 +91,7 @@ export function BattleStickyCta({
                     className={
                       isOther
                         ? "flex h-[44px] items-center justify-center gap-1.5 rounded-xl border-2 border-[#F08A3C] bg-white px-2 text-[14px] font-bold text-[#B4500B] transition-transform active:scale-[0.98]"
-                        : "flex h-[44px] items-center justify-center gap-1.5 rounded-xl bg-gradient-to-b from-[#F08A3C] to-[#DE7429] px-2 text-[14px] font-bold text-white shadow-sm transition-transform active:scale-[0.98]"
+                        : "flex h-[44px] items-center justify-center gap-1.5 rounded-xl bg-gradient-to-b from-[#B4500B] to-[#9A4309] px-2 text-[14px] font-bold text-white shadow-sm transition-transform active:scale-[0.98]"
                     }
                   >
                     <span className="truncate">Visit {p.name}</span>

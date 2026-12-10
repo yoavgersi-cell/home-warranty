@@ -106,7 +106,7 @@ function ThreadCard({
 
       {thread.replies && thread.replies.length > 0 && (
         <div className="mt-3 border-l-2 border-gray-200 pl-3">
-          <p className="text-[11.5px] font-semibold text-gray-500">u/{thread.replies[0].author}</p>
+          <p className="text-[12px] font-semibold text-gray-500">u/{thread.replies[0].author}</p>
           <p className="mt-0.5 text-[12.5px] leading-relaxed text-gray-700">{thread.replies[0].body}</p>
         </div>
       )}
@@ -178,7 +178,7 @@ export function RedditThreadCarousel({
         ))}
       </div>
 
-      <p className="mt-3 text-[11.5px] leading-relaxed text-gray-500">
+      <p className="mt-3 text-[12px] leading-relaxed text-gray-500">
         Excerpts from public Reddit posts, lightly trimmed; vote and comment counts shown as
         captured at the time of review. Reddit is a trademark of Reddit, Inc. and is not affiliated
         with this site.

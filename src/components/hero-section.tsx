@@ -76,7 +76,7 @@ export function HeroSection({
               { label: "Top-Rated Options", icon: Star },
               { label: "Free Online Quotes", icon: Zap },
             ].map(({ label, icon: Icon }) => (
-              <span key={label} className="flex items-center gap-1 text-[11px] sm:text-[13px] font-medium text-gray-500 whitespace-nowrap">
+              <span key={label} className="flex items-center gap-1 text-[12px] sm:text-[13px] font-medium text-gray-500 whitespace-nowrap">
                 <Icon className="h-3 w-3 sm:h-3.5 sm:w-3.5 shrink-0 text-[#B4500B]" strokeWidth={1.5} />
                 {label}
               </span>

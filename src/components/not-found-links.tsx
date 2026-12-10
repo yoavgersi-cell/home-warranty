@@ -25,7 +25,7 @@ export function NotFoundLinks({
       <div className="mt-8 flex flex-col gap-3 sm:flex-row">
         <Link
           href={href("/")}
-          className="inline-flex h-[46px] items-center justify-center gap-2 rounded-xl bg-[#F08A3C] px-6 text-[14px] font-bold text-white transition-colors hover:bg-[#DE7429]"
+          className="inline-flex h-[46px] items-center justify-center gap-2 rounded-xl bg-[#B4500B] px-6 text-[14px] font-bold text-white transition-colors hover:bg-[#9A4309]"
         >
           <Home className="h-4 w-4" strokeWidth={2} />
           Compare all providers

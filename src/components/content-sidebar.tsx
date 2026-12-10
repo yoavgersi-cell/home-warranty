@@ -53,7 +53,7 @@ export function ContentSidebar({ config, providers, articles, pageType, sourceFl
                           position={pi + 1}
                           pageType={pageType}
                           sourceFlow={sourceFlow}
-                          className="shrink-0 rounded-lg bg-[#F08A3C] px-3 py-1.5 text-[12px] font-bold text-white transition-colors hover:bg-[#DE7429]"
+                          className="shrink-0 rounded-lg bg-[#B4500B] px-3 py-1.5 text-[12px] font-bold text-white transition-colors hover:bg-[#9A4309]"
                         >
                           Visit
                         </ProviderCta>
@@ -75,7 +75,7 @@ export function ContentSidebar({ config, providers, articles, pageType, sourceFl
                   </p>
                   <Link
                     href={config.quizCta.ctaUrl}
-                    className="mt-4 flex h-[40px] w-full items-center justify-center gap-1.5 rounded-lg bg-[#F08A3C] text-[13px] font-bold text-white transition-colors hover:bg-[#DE7429]"
+                    className="mt-4 flex h-[40px] w-full items-center justify-center gap-1.5 rounded-lg bg-[#B4500B] text-[13px] font-bold text-white transition-colors hover:bg-[#9A4309]"
                   >
                     {config.quizCta.ctaText}
                     <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.5} />
@@ -101,7 +101,7 @@ export function ContentSidebar({ config, providers, articles, pageType, sourceFl
                           {article.title}
                         </p>
                         {article.category && (
-                          <span className="mt-0.5 inline-block text-[11px] text-gray-500">
+                          <span className="mt-0.5 inline-block text-[12px] text-gray-500">
                             {article.category}
                           </span>
                         )}
@@ -131,7 +131,7 @@ export function ContentSidebar({ config, providers, articles, pageType, sourceFl
                 </p>
                 <Link
                   href={config.quizCta.ctaUrl}
-                  className="mt-4 inline-flex h-[44px] items-center justify-center gap-1.5 rounded-lg bg-[#F08A3C] px-6 text-[14px] font-bold text-white"
+                  className="mt-4 inline-flex h-[44px] items-center justify-center gap-1.5 rounded-lg bg-[#B4500B] px-6 text-[14px] font-bold text-white"
                 >
                   {config.quizCta.ctaText}
                   <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.5} />
@@ -159,7 +159,7 @@ export function ContentSidebar({ config, providers, articles, pageType, sourceFl
                         position={pi + 1}
                         pageType={pageType}
                         sourceFlow={sourceFlow}
-                        className="shrink-0 rounded-lg bg-[#F08A3C] px-3 py-1.5 text-[12px] font-bold text-white"
+                        className="shrink-0 rounded-lg bg-[#B4500B] px-3 py-1.5 text-[12px] font-bold text-white"
                       >
                         Visit
                       </ProviderCta>

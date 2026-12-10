@@ -11,6 +11,7 @@ import { olderHomesGuide } from "./articles/older-homes";
 import { coverageLimitsGuide } from "./articles/coverage-limits";
 import { scamLettersGuide } from "./articles/scam-letters";
 import { hvacGuide } from "./articles/hvac";
+import { bestCompaniesGuide } from "./articles/best-companies";
 import { waitingPeriodGuide } from "./articles/waiting-period";
 import { worthItGuide } from "./articles/worth-it";
 import { costGuide } from "./articles/cost";
@@ -750,6 +751,234 @@ const battles: BattleData[] = [
     ],
     features: features("home-warranty-of-america", "home-service-club", { caps: "provider1", states: "provider1" }),
     updatedAt: UPDATED,
+  },];
+
+/**
+ * Comparison pages written but not yet published. They are released two a
+ * week (move the first two entries into `battles` above, set updatedAt to the
+ * release date) so new pages reach Google gradually rather than all at once.
+ * Exported so it isn't flagged as unused; nothing renders it.
+ */
+export const battleQueue: BattleData[] = [
+  // Remaining matchups among our seven companies. Facts mirror FACTS above,
+  // our reviews and the coverage-limits / HVAC guides (Nov-Dec 2026).
+  {
+    slug: "american-home-shield-vs-home-warranty-of-america",
+    provider1Id: "american-home-shield",
+    provider2Id: "home-warranty-of-america",
+    title: "American Home Shield vs Home Warranty of America",
+    subtitle: "The biggest national brand vs a $5,000-per-item plan sold in all 50 states",
+    description:
+      "American Home Shield vs Home Warranty of America (HWA): plans, prices, coverage limits, service fees, availability and which is better for your home in 2026.",
+    intro:
+      "American Home Shield, founded in 1971 and owned by Frontdoor, sells three tiers with clearly published limits. Home Warranty of America, owned by Choice Home Warranty since 2022, sells two plans with up to $5,000 per covered item and is available in every state. Here's how they compare on the terms that decide a claim.",
+    verdict:
+      "American Home Shield is the better pick for most homes: $5,000 per HVAC system, a $50,000 total cap, unlimited refrigerant on ShieldPlatinum and the most complete top tier. Home Warranty of America is worth a look if you live in Alaska or Hawaii (where AHS isn't sold) or want a single high per-item limit, but its $15,000 total cap and sub-limits on items like tankless water heaters are lower.",
+    verdictWinnerPoints: ["$5,000 per HVAC system on every plan", "$50,000 total cap per term", "Unlimited refrigerant and code coverage on ShieldPlatinum"],
+    verdictLoserPoints: ["Up to $5,000 per covered item", "Sold in all 50 states", "AC included only on Premier Plus"],
+    winnerId: "american-home-shield",
+    categories: [
+      { name: "Coverage limits", winner: "provider1", explanation: "Both advertise up to $5,000 on major items, but AHS's $50,000 total cap is far above HWA's $15,000, and HWA has reported sub-limits such as $1,000 for tankless water heaters.", supportingPoints: ["AHS: $50,000 per term", "HWA: $15,000 per term"] },
+      { name: "Top-tier extras", winner: "provider1", explanation: "ShieldPlatinum adds unlimited refrigerant, an annual HVAC tune-up, roof leak repair up to $1,000 and $250 for permits and code. HWA sells code coverage as an add-on.", supportingPoints: ["ShieldPlatinum extras", "HWA code coverage optional"] },
+      { name: "Availability", winner: "provider2", explanation: "HWA is sold in all 50 states; AHS isn't available in Alaska or Hawaii.", supportingPoints: ["HWA: all 50 states", "AHS: not in AK or HI"] },
+      { name: "Price", winner: "tie", explanation: "AHS ranges from about $30 a month (systems only) to $90 (Platinum); HWA's sample quotes run about $48-$61. Comparable combined plans cost about the same.", supportingPoints: ["AHS ~$30-$90/mo", "HWA ~$48-$61/mo"] },
+    ],
+    features: features("american-home-shield", "home-warranty-of-america", { caps: "provider1", states: "provider2", since: "provider1" }),
+    updatedAt: "2026-12-05",
+  },
+  {
+    slug: "choice-home-warranty-vs-2-10-home-buyers-warranty",
+    provider1Id: "choice-home-warranty",
+    provider2Id: "2-10-home-buyers-warranty",
+    title: "Choice Home Warranty vs 2-10 Home Buyers Warranty",
+    subtitle: "Two simple plans with a $3,000 per-item limit vs a builder and real estate specialist",
+    description:
+      "Choice Home Warranty vs 2-10 Home Buyers Warranty: plans, prices, coverage limits, service fees and which is better for homeowners and home buyers in 2026.",
+    intro:
+      "Choice Home Warranty sells two straightforward plans directly to homeowners with a $3,000 limit on every covered item. 2-10 Home Buyers Warranty, owned by Frontdoor since 2024, is best known in real estate and new construction, with published limits of $5,000 per HVAC system and $2,000 per appliance. Here's how they compare.",
+    verdict:
+      "Choice is our pick for most existing homeowners: simple plans, a $3,000 limit on every covered item (above 2-10's $2,000 appliance limit) and availability in 49 states. 2-10 is the better fit for buyers of new construction or homes sold through its real estate partners, and its $5,000 HVAC limit is higher than Choice's $3,000.",
+    verdictWinnerPoints: ["$3,000 per covered item, including appliances", "Two easy-to-compare plans", "Sold in 49 states"],
+    verdictLoserPoints: ["$5,000 per HVAC system", "Strong builder and real estate programs", "$50,000 total cap per term"],
+    winnerId: "choice-home-warranty",
+    categories: [
+      { name: "Appliance limits", winner: "provider1", explanation: "Choice pays up to $3,000 per covered appliance; 2-10's help center lists $2,000 per appliance.", supportingPoints: ["Choice: $3,000", "2-10: $2,000"] },
+      { name: "HVAC limits", winner: "provider2", explanation: "2-10 lists $5,000 per covered HVAC system (with $10 per pound of refrigerant inside the limit); Choice's limit is $3,000.", supportingPoints: ["2-10: $5,000 per system", "Choice: $3,000"] },
+      { name: "Plan simplicity", winner: "provider1", explanation: "Choice's Basic and Total plans are easy to compare; 2-10's plan names vary by sales channel and changed in 2026.", supportingPoints: ["Choice: two plans", "2-10: names vary by channel"] },
+      { name: "Home buyers and new construction", winner: "provider2", explanation: "2-10 has deep builder and real estate relationships, and buyer coverage starts at closing.", supportingPoints: ["Builder warranties", "Real estate programs"] },
+      { name: "Availability", winner: "provider1", explanation: "Choice is sold everywhere except Washington; 2-10 is reported as unavailable in several states, including Alaska and Hawaii.", supportingPoints: ["Choice: not in WA", "2-10: several states excluded"] },
+    ],
+    features: features("choice-home-warranty", "2-10-home-buyers-warranty", { states: "provider1", caps: "provider2" }),
+    updatedAt: "2026-12-05",
+  },
+  {
+    slug: "select-home-warranty-vs-first-american",
+    provider1Id: "first-american",
+    provider2Id: "select-home-warranty",
+    title: "Select Home Warranty vs First American",
+    matchupLabel: "Select Home Warranty vs First American",
+    subtitle: "The lowest prices vs the highest HVAC and appliance limits",
+    description:
+      "Select Home Warranty vs First American: prices, coverage limits, service fees, availability and which home warranty is better value in 2026.",
+    intro:
+      "Select Home Warranty and First American sit at opposite ends of the market. Select is one of the cheapest plans we track, with limits of about $500 per appliance. First American costs more but has no dollar limit on conventional HVAC and $3,500-$7,000 per appliance, in the roughly 35-37 states where it's sold.",
+    verdict:
+      "First American is the better home warranty where it's available: its limits are many times higher than Select's, which matters on any real replacement. Select is only the better choice if you want the lowest monthly price for small repairs and accept low caps and possible cash payouts at depreciated value.",
+    verdictWinnerPoints: ["No dollar limit on conventional HVAC", "$3,500-$7,000 per appliance", "No annual total cap"],
+    verdictLoserPoints: ["Among the lowest monthly prices", "Cheap add-ons and frequent promotions", "Sold in more states"],
+    winnerId: "first-american",
+    categories: [
+      { name: "Coverage limits", winner: "provider1", explanation: "First American: no dollar limit on conventional HVAC and $3,500-$7,000 per appliance. Select: about $500 per appliance and about $2,000-$3,000 for HVAC.", supportingPoints: ["FA: high limits", "Select: ~$500 per item"] },
+      { name: "Price", winner: "provider2", explanation: "Select's plans run about $36-$64 a month before promotions; First American's run about $37-$142 depending on plan and state.", supportingPoints: ["Select ~$36-$64/mo", "FA ~$37-$142/mo"] },
+      { name: "How replacements are paid", winner: "provider1", explanation: "First American pays cash at negotiated supplier rates; Select's terms allow cash at the item's depreciated value, which can be a small fraction of a new item's cost.", supportingPoints: ["FA: supplier rates", "Select: depreciated value"] },
+      { name: "Availability", winner: "provider2", explanation: "Select is reported unavailable in only a few states; First American sells in about 35-37 states plus D.C.", supportingPoints: ["Select: most states", "FA: ~35-37 states + DC"] },
+    ],
+    features: features("first-american", "select-home-warranty", { caps: "provider1", price: "provider2" }),
+    updatedAt: "2026-12-05",
+  },
+  {
+    slug: "select-home-warranty-vs-home-service-club",
+    provider1Id: "select-home-warranty",
+    provider2Id: "home-service-club",
+    title: "Select Home Warranty vs The Home Service Club",
+    subtitle: "Two budget plans: low monthly prices vs coverage regardless of age",
+    description:
+      "Select Home Warranty vs The Home Service Club: prices, coverage limits, service fees and which budget home warranty is better in 2026.",
+    intro:
+      "Select Home Warranty and The Home Service Club both sell lower-limit plans. Select is cheaper per month and frequently runs promotions; The Home Service Club covers items regardless of age, make or model but caps each item at $300-$2,000 and the whole plan at about $6,000-$9,000 a year.",
+    verdict:
+      "Select is the better budget pick for most homes thanks to its lower prices and cheap add-ons. The Home Service Club suits homeowners with very old appliances who value its age-agnostic coverage, but both plans have low limits - if replacements are your worry, a higher-limit plan such as Choice ($3,000 per item) is worth comparing.",
+    verdictWinnerPoints: ["Lower monthly price", "Cheap add-ons and frequent promotions", "Three plans to fit systems, appliances or both"],
+    verdictLoserPoints: ["Covers items regardless of age, make or model", "Higher per-item caps on some items", "Comprehensive plan covers 33 items"],
+    winnerId: "select-home-warranty",
+    categories: [
+      { name: "Price", winner: "provider1", explanation: "Select runs about $36-$64 a month before promotions; The Home Service Club about $54-$67.", supportingPoints: ["Select ~$36-$64/mo", "HSC ~$54-$67/mo"] },
+      { name: "Coverage limits", winner: "provider2", explanation: "Select caps many items at about $500; The Home Service Club's caps run $300-$2,000 by item, though its annual totals are only about $6,000-$9,000.", supportingPoints: ["Select ~$500 per item", "HSC $300-$2,000 per item"] },
+      { name: "Older equipment", winner: "provider2", explanation: "The Home Service Club says it covers items regardless of age, make or model.", supportingPoints: ["Age-agnostic coverage"] },
+      { name: "Plan options", winner: "provider1", explanation: "Select's Bronze, Gold and Platinum Care map neatly to appliances, systems or both.", supportingPoints: ["Three clear tiers"] },
+    ],
+    features: features("select-home-warranty", "home-service-club", { price: "provider1" }),
+    updatedAt: "2026-12-05",
+  },
+  {
+    slug: "select-home-warranty-vs-2-10-home-buyers-warranty",
+    provider1Id: "2-10-home-buyers-warranty",
+    provider2Id: "select-home-warranty",
+    title: "Select Home Warranty vs 2-10 Home Buyers Warranty",
+    matchupLabel: "Select Home Warranty vs 2-10 Home Buyers Warranty",
+    subtitle: "A low-price plan vs clear $5,000 HVAC and $2,000 appliance limits",
+    description:
+      "Select Home Warranty vs 2-10 Home Buyers Warranty: prices, coverage limits, service fees and which home warranty is better value in 2026.",
+    intro:
+      "Select Home Warranty competes on price, with limits of about $500 per appliance. 2-10 Home Buyers Warranty, owned by Frontdoor, publishes higher limits - $5,000 per HVAC system, $2,000 per appliance and $50,000 per term - and is strong in real estate and new construction.",
+    verdict:
+      "2-10 is the better home warranty for most people: its published limits are several times higher than Select's on the items that cost the most to fix. Select is only the better pick if the lowest monthly price matters most and you mainly expect small repairs.",
+    verdictWinnerPoints: ["$5,000 per HVAC system", "$2,000 per appliance", "$50,000 total cap per term"],
+    verdictLoserPoints: ["Lower monthly price", "Cheap add-ons and promotions", "Sold in more states"],
+    winnerId: "2-10-home-buyers-warranty",
+    categories: [
+      { name: "Coverage limits", winner: "provider1", explanation: "2-10: $5,000 per HVAC system and $2,000 per appliance. Select: about $500 per appliance and about $2,000-$3,000 for HVAC.", supportingPoints: ["2-10: $5,000 HVAC", "Select: ~$500 per item"] },
+      { name: "Price", winner: "provider2", explanation: "Select's plans run about $36-$64 a month before promotions; 2-10 prices by address, with plans reported from about $27-$35 a month at the low end.", supportingPoints: ["Select ~$36-$64/mo", "2-10 quoted by address"] },
+      { name: "How replacements are paid", winner: "provider1", explanation: "Select's terms allow cash at depreciated value; we found no depreciation clause in 2-10's published materials.", supportingPoints: ["Select: depreciated value"] },
+      { name: "Home buyers", winner: "provider1", explanation: "2-10's buyer plans start at closing and it has strong builder relationships.", supportingPoints: ["Real estate and builder programs"] },
+    ],
+    features: features("2-10-home-buyers-warranty", "select-home-warranty", { caps: "provider1" }),
+    updatedAt: "2026-12-05",
+  },
+  {
+    slug: "first-american-vs-home-warranty-of-america",
+    provider1Id: "first-american",
+    provider2Id: "home-warranty-of-america",
+    title: "First American vs Home Warranty of America",
+    subtitle: "The highest HVAC limits vs a $5,000-per-item plan in all 50 states",
+    description:
+      "First American vs Home Warranty of America (HWA): prices, coverage limits, service fees, availability and which home warranty is better in 2026.",
+    intro:
+      "First American Home Warranty has no dollar limit on conventional HVAC and high appliance limits, but sells in only about 35-37 states. Home Warranty of America, owned by Choice since 2022, offers up to $5,000 per covered item with a $15,000 total cap and sells in every state.",
+    verdict:
+      "First American is the better choice where it's sold, especially for older or expensive HVAC systems: no dollar limit on conventional HVAC and no annual total cap. Home Warranty of America is the better option if First American isn't available in your state.",
+    verdictWinnerPoints: ["No dollar limit on conventional HVAC", "No annual total cap", "$3,500-$7,000 per appliance"],
+    verdictLoserPoints: ["Sold in all 50 states", "Up to $5,000 per covered item", "Simple two-plan lineup"],
+    winnerId: "first-american",
+    categories: [
+      { name: "HVAC coverage", winner: "provider1", explanation: "First American has no dollar limit on conventional HVAC; HWA covers up to $5,000 per item, with some heating systems capped at $1,500 per reviewers.", supportingPoints: ["FA: no dollar limit", "HWA: up to $5,000"] },
+      { name: "Total cap", winner: "provider1", explanation: "First American has no annual total cap; HWA's is $15,000 per term.", supportingPoints: ["FA: none", "HWA: $15,000"] },
+      { name: "Availability", winner: "provider2", explanation: "HWA sells in all 50 states; First American in about 35-37 states plus D.C.", supportingPoints: ["HWA: 50 states", "FA: ~35-37 states + DC"] },
+      { name: "Price", winner: "tie", explanation: "HWA's sample quotes run about $48-$61 a month; First American ranges about $37-$142 by plan and state.", supportingPoints: ["Similar for comparable plans"] },
+    ],
+    features: features("first-american", "home-warranty-of-america", { caps: "provider1", states: "provider2" }),
+    updatedAt: "2026-12-05",
+  },
+  {
+    slug: "first-american-vs-home-service-club",
+    provider1Id: "first-american",
+    provider2Id: "home-service-club",
+    title: "First American vs The Home Service Club",
+    subtitle: "High limits and no annual cap vs low caps with age-agnostic coverage",
+    description:
+      "First American vs The Home Service Club: prices, coverage limits, service fees and which home warranty is better for your home in 2026.",
+    intro:
+      "First American offers some of the highest limits we track - no dollar limit on conventional HVAC and no annual total cap. The Home Service Club covers items regardless of age but caps most items at $300-$2,000 and the whole plan at about $6,000-$9,000 a year.",
+    verdict:
+      "First American is the clear pick where it's sold: a single HVAC replacement can exhaust much of The Home Service Club's annual total, while First American has no dollar limit on conventional HVAC. The Home Service Club is an option where First American isn't available and your main need is small repairs on older items.",
+    verdictWinnerPoints: ["No dollar limit on conventional HVAC", "No annual total cap", "$3,500-$7,000 per appliance"],
+    verdictLoserPoints: ["Covers items regardless of age", "Comprehensive plan covers 33 items"],
+    winnerId: "first-american",
+    categories: [
+      { name: "Coverage limits", winner: "provider1", explanation: "First American: no dollar limit on conventional HVAC, $3,500-$7,000 per appliance, no annual cap. HSC: $300-$2,000 per item and $6,000-$9,000 per year.", supportingPoints: ["FA: high limits", "HSC: low caps"] },
+      { name: "Older equipment", winner: "provider2", explanation: "The Home Service Club advertises coverage regardless of age, make or model; First American also covers older items that are working when coverage starts.", supportingPoints: ["Age-agnostic coverage"] },
+      { name: "Availability", winner: "provider2", explanation: "First American sells in about 35-37 states plus D.C.; The Home Service Club reports no excluded states.", supportingPoints: ["FA: ~35-37 states + DC"] },
+    ],
+    features: features("first-american", "home-service-club", { caps: "provider1" }),
+    updatedAt: "2026-12-05",
+  },
+  {
+    slug: "home-warranty-of-america-vs-2-10-home-buyers-warranty",
+    provider1Id: "home-warranty-of-america",
+    provider2Id: "2-10-home-buyers-warranty",
+    title: "Home Warranty of America vs 2-10 Home Buyers Warranty",
+    subtitle: "Up to $5,000 per item in all 50 states vs a real estate and builder specialist",
+    description:
+      "Home Warranty of America vs 2-10 Home Buyers Warranty: prices, coverage limits, service fees, availability and which is better in 2026.",
+    intro:
+      "Home Warranty of America, owned by Choice, offers up to $5,000 per covered item and sells in every state. 2-10 Home Buyers Warranty, owned by Frontdoor, lists $5,000 per HVAC system, $2,000 per appliance and $50,000 per term, and focuses on home buyers and new construction.",
+    verdict:
+      "Home Warranty of America is the better pick for most existing homeowners: up to $5,000 per item (including appliances, above 2-10's $2,000) and availability in all 50 states. 2-10 is better for buyers of new construction and for anyone who wants its higher $50,000 total cap.",
+    verdictWinnerPoints: ["Up to $5,000 per covered item", "Sold in all 50 states", "Simple two-plan lineup"],
+    verdictLoserPoints: ["$50,000 total cap per term", "Builder and real estate programs", "Published, clear limits"],
+    winnerId: "home-warranty-of-america",
+    categories: [
+      { name: "Per-item limits", winner: "provider1", explanation: "HWA advertises up to $5,000 per covered item; 2-10 lists $5,000 for HVAC but $2,000 per appliance.", supportingPoints: ["HWA: up to $5,000", "2-10: $2,000 appliances"] },
+      { name: "Total cap", winner: "provider2", explanation: "2-10's total cap is $50,000 per term; HWA's is $15,000.", supportingPoints: ["2-10: $50,000", "HWA: $15,000"] },
+      { name: "Availability", winner: "provider1", explanation: "HWA sells in all 50 states; 2-10 is reported as unavailable in several states.", supportingPoints: ["HWA: 50 states"] },
+      { name: "Home buyers", winner: "provider2", explanation: "2-10 is a specialist in builder and real estate warranties, with buyer coverage starting at closing.", supportingPoints: ["Builder programs"] },
+    ],
+    features: features("home-warranty-of-america", "2-10-home-buyers-warranty", { states: "provider1" }),
+    updatedAt: "2026-12-05",
+  },
+  {
+    slug: "home-service-club-vs-2-10-home-buyers-warranty",
+    provider1Id: "2-10-home-buyers-warranty",
+    provider2Id: "home-service-club",
+    title: "The Home Service Club vs 2-10 Home Buyers Warranty",
+    matchupLabel: "The Home Service Club vs 2-10 Home Buyers Warranty",
+    subtitle: "Low caps with age-agnostic coverage vs published $5,000 HVAC limits",
+    description:
+      "The Home Service Club vs 2-10 Home Buyers Warranty: prices, coverage limits, service fees and which home warranty is better value in 2026.",
+    intro:
+      "The Home Service Club covers items regardless of age, make or model, with caps of $300-$2,000 per item and $6,000-$9,000 per year. 2-10 Home Buyers Warranty lists $5,000 per HVAC system, $2,000 per appliance and $50,000 per term.",
+    verdict:
+      "2-10 is the better choice for most homes: its HVAC limit and annual total are far higher, which matters on any major failure. The Home Service Club suits homeowners who mainly want small repairs on very old items.",
+    verdictWinnerPoints: ["$5,000 per HVAC system", "$50,000 total cap per term", "Strong real estate and builder programs"],
+    verdictLoserPoints: ["Covers items regardless of age", "Comprehensive plan covers 33 items"],
+    winnerId: "2-10-home-buyers-warranty",
+    categories: [
+      { name: "Coverage limits", winner: "provider1", explanation: "2-10: $5,000 per HVAC system, $2,000 per appliance, $50,000 per term. HSC: $300-$2,000 per item and $6,000-$9,000 per year.", supportingPoints: ["2-10: higher limits", "HSC: low caps"] },
+      { name: "Older equipment", winner: "provider2", explanation: "The Home Service Club advertises coverage regardless of age, make or model.", supportingPoints: ["Age-agnostic coverage"] },
+      { name: "Price", winner: "tie", explanation: "HSC runs about $54-$67 a month; 2-10 prices by address.", supportingPoints: ["Compare quotes"] },
+    ],
+    features: features("2-10-home-buyers-warranty", "home-service-club", { caps: "provider1" }),
+    updatedAt: "2026-12-05",
   },
 ];
 
@@ -781,12 +1010,7 @@ export const homeWarrantyConfig: SiteConfig = {
     featuredImageUrl: "/sidebar-featured.webp",
     featuredImageAlt: "Home warranty plans compared",
     featuredImageLink: "#",
-    blockOrder: ["socialProof", "secureBadge", "editorialReviews", "rankingMethodology", "disclosure"],
-  },
-
-  cardSocialProof: {
-    number: "12,600+",
-    text: "homeowners compared plans this month",
+    blockOrder: ["secureBadge", "editorialReviews", "rankingMethodology", "disclosure"],
   },
 
   ranking: {
@@ -1061,7 +1285,7 @@ export const homeWarrantyConfig: SiteConfig = {
       pricingPlans: [
         {
           name: "ShieldSilver",
-          medication: "14 home systems - heating, cooling, plumbing, electrical, water heater and more",
+          medication: "Home systems - heating, cooling, ductwork, plumbing, electrical, water heater and more",
           price: "~$30-$40",
           unit: "/mo",
           cadence: "Reported",
@@ -1085,7 +1309,7 @@ export const homeWarrantyConfig: SiteConfig = {
         },
       ],
       treatmentOptions: [
-        "ShieldSilver - 14 home systems",
+        "ShieldSilver - home systems",
         "ShieldGold - systems plus kitchen and laundry appliances",
         "ShieldPlatinum - adds roof leak repair, HVAC tune-up, permits and code violations",
         "Add-ons - pool/spa, well pump, septic pump, guest unit, electronics and more",
@@ -1407,6 +1631,7 @@ export const homeWarrantyConfig: SiteConfig = {
   battles,
 
   articles: [
+    bestCompaniesGuide,
     homeWarrantyGuide,
     claimDeniedGuide,
     coverageGuide,
@@ -1523,7 +1748,7 @@ export const homeWarrantyConfig: SiteConfig = {
         },
         {
           heading: "How do I choose a home warranty company?",
-          body: `<p>Compare the coverage limits on your most expensive items first (usually HVAC), then the exclusions, service fee, availability in your state and price. Read the sample contract for your state before buying, and check complaint records. Our <a href="/">home warranty rankings</a> compare seven companies; for most homeowners who want simple, moderately priced coverage, <a href="/reviews/choice-home-warranty">Choice Home Warranty</a> is our featured pick, and <a href="/reviews/american-home-shield">American Home Shield</a> and <a href="/reviews/first-american">First American</a> offer higher limits. Be wary of "final notice" letters about warranties - see our <a href="/articles/home-warranty-scam-letters">scam letter guide</a>.</p><p class="cta-row"><a href="/articles/home-warranty-guide">→ Read the complete home warranty guide</a></p>`,
+          body: `<p>Compare the coverage limits on your most expensive items first (usually HVAC), then the exclusions, service fee, availability in your state and price. Read the sample contract for your state before buying, and check complaint records. Our <a href="/articles/best-home-warranty-companies-compared">comparison of the best home warranty companies</a> ranks seven companies; for most homeowners who want simple, moderately priced coverage, <a href="/reviews/choice-home-warranty">Choice Home Warranty</a> is our featured pick, and <a href="/reviews/american-home-shield">American Home Shield</a> and <a href="/reviews/first-american">First American</a> offer higher limits. Be wary of "final notice" letters about warranties - see our <a href="/articles/home-warranty-scam-letters">scam letter guide</a>.</p><p class="cta-row"><a href="/articles/home-warranty-guide">→ Read the complete home warranty guide</a></p>`,
         },
         {
           heading: "Sources",
@@ -1540,39 +1765,81 @@ export const homeWarrantyConfig: SiteConfig = {
       slug: "how-to-file-a-home-warranty-claim",
       title: "How to File a Home Warranty Claim: Step by Step",
       description:
-        "How to file a home warranty claim, what happens after, what to do if it's denied, and tips to get a faster, fuller payout.",
+        "How to file a home warranty claim in 7 steps: what to have ready, what it costs, how long it takes, what happens after, and what to do if it's denied.",
       category: "Claims",
-      readTime: "5 min read",
+      readTime: "9 min read",
       publishedAt: "2026-10-12",
-      updatedAt: "2026-10-12",
+      updatedAt: "2026-12-04",
       heroColor: "#FFF3EA",
       author: AUTHOR,
       keyTakeaways: [
-        "File as soon as a covered item stops working - online, in the app or by phone.",
-        "You'll pay the service call fee when the technician visits.",
-        "Don't hire your own contractor or pay for repairs without approval.",
-        "If denied, get the reason in writing and escalate.",
+        "File as soon as a covered item stops working - online, in the app or by phone - and never hire your own contractor first.",
+        "You'll pay a service fee (about $65-$150) when the technician visits; service usually starts within 24-48 hours.",
+        "The company decides whether to repair, replace or pay cash, up to the plan's limit; you pay anything above the limit or excluded.",
+        "If a claim is denied, get the reason and the contract clause in writing, then escalate to a supervisor and your state regulator.",
       ],
       sections: [
         {
-          heading: "Step 1: Check your contract",
-          body: `<div class="qa"><strong>Quick answer</strong>To file a home warranty claim, confirm the item is covered and that you're past the waiting period, file online or by phone as soon as the problem starts, pay the service fee when the technician visits, and let the company decide whether to repair, replace or pay cash. Don't hire your own contractor first - unauthorized repairs are a common reason claims are denied.</div><p>Confirm the item is covered by your plan, note the cap, and check that you're past any waiting period.</p>`,
+          heading: "How do I file a home warranty claim?",
+          body: `<div class="qa"><strong>Quick answer</strong>To file a home warranty claim, confirm the item is covered and you're past the waiting period, file online, in the app or by phone as soon as the problem starts, pay the service fee when the technician visits, and let the company decide whether to repair, replace or pay cash. Don't hire your own contractor first - unauthorized repairs are a common reason claims are denied.</div>
+<ol>
+<li><strong>Stop using the item</strong> if it's unsafe (gas smell, sparking, flooding) and handle the emergency first.</li>
+<li><strong>Check your contract</strong> for coverage, limits and the waiting period.</li>
+<li><strong>Gather your details</strong>: contract number, item make, model and age, and a description of the problem.</li>
+<li><strong>File the claim</strong> online, in the app or by phone.</li>
+<li><strong>Schedule the technician</strong> the company assigns, and pay the service fee at the visit.</li>
+<li><strong>Get the decision</strong>: repair, replacement, cash offer or denial - ideally in writing.</li>
+<li><strong>Keep records</strong> of every call, work order and receipt.</li>
+</ol>`,
         },
         {
-          heading: "Step 2: File the claim",
-          body: `<p>File online, in the company's app or by phone. Describe the problem clearly and include the make, model and age of the item if you know them. Most major companies accept claims around the clock.</p>`,
+          heading: "What do I need before filing a claim?",
+          body: `<table>
+<thead><tr><th>Have ready</th><th>Why it matters</th></tr></thead>
+<tbody>
+<tr><td>Contract or account number</td><td>Speeds up the claim and confirms your plan</td></tr>
+<tr><td>Item make, model and approximate age</td><td>Helps the company assign the right contractor and order parts</td></tr>
+<tr><td>A clear description of the symptoms and when they started</td><td>Shows the failure is new, not pre-existing</td></tr>
+<tr><td>Photos or a short video</td><td>Documents the condition before anyone touches it</td></tr>
+<tr><td>Maintenance records (HVAC tune-ups, water heater flushes)</td><td>Your best defense against a "lack of maintenance" denial</td></tr>
+</tbody>
+</table>`,
         },
         {
-          heading: "Step 3: The technician visit",
-          body: `<p>The company assigns a contractor, who contacts you to schedule. You pay the service call fee at the visit. The technician diagnoses the problem and reports to the warranty company, which decides coverage.</p>`,
+          heading: "How much does it cost to file a home warranty claim?",
+          body: `<p>You pay the service fee - commonly about $65-$150 - per claim or visit, plus any costs the plan doesn't cover, such as amounts above the item's limit, refrigerant beyond a per-pound cap, or code upgrades. Some companies charge the fee even if the claim is denied. See our <a href="/articles/best-home-warranty-no-deductible">service fee guide</a> and <a href="/articles/home-warranty-coverage-limits">coverage limits comparison</a>.</p>`,
         },
         {
-          heading: "Step 4: Repair, replacement or cash-out",
-          body: `<p>Covered items are repaired up to the cap, replaced if repair isn't practical, or the company may offer cash. If parts are on backorder, ask for a timeline in writing.</p>`,
+          heading: "How long does a home warranty claim take?",
+          body: `<p>Usually 24-48 hours to schedule a technician for a standard request, with faster handling promised for emergencies such as no heat in winter or no AC in extreme heat. Repairs can take longer if parts are on backorder, and replacements often take a week or more. Texas requires residential service contracts to state that service normally begins within 48 hours. If a repair stalls, ask for a written timeline and escalate.</p>`,
         },
         {
-          heading: "What should you do if your home warranty claim is denied?",
-          body: `<p>Ask for the reason and the contract clause in writing, provide maintenance records if relevant, and escalate to a supervisor. If you still disagree, you can file a complaint with your state's regulator or attorney general. Read <a href="/articles/home-warranty-claim-denied">why claims get denied</a> to avoid common pitfalls.</p><p class="cta-row"><a href="/articles/home-warranty-guide">→ Read the complete home warranty guide</a></p>${DISCLAIMER}`,
+          heading: "What happens during the technician visit?",
+          body: `<p>The company assigns a contractor from its network, who contacts you to schedule. At the visit you pay the service fee, and the technician diagnoses the problem and reports to the warranty company, which decides coverage. Ask the technician to note the cause of failure and the item's condition on the work order - that record matters if coverage is disputed.</p>`,
+        },
+        {
+          heading: "Will the company repair, replace or pay cash?",
+          body: `<p>The company chooses. It usually repairs first, replaces when repair isn't practical, and sometimes offers cash instead - often at its own cost, not retail. Replacements are with an item of similar features and efficiency, not necessarily the same brand. Before accepting cash, ask how the amount was calculated and read any check endorsement, which may close the claim. Our <a href="/articles/home-warranty-coverage-limits">coverage limits guide</a> compares how each company values cash payouts.</p>`,
+        },
+        {
+          heading: "Can I use my own contractor?",
+          body: `<p>Usually only with the company's approval before work starts. Some plans allow you to choose your own licensed contractor and reimburse you up to a set amount; others require their network. Paying for a repair first and asking to be reimbursed later is one of the most common reasons claims are denied.</p>`,
+        },
+        {
+          heading: "What should I do if my home warranty claim is denied?",
+          body: `<p>Ask for the reason and the exact contract clause in writing, then respond with evidence - maintenance records, photos, a second opinion from an independent contractor. Escalate to a supervisor or the company's claims review team. If you still disagree, file a complaint with your state's home warranty regulator or attorney general and the Better Business Bureau. Our <a href="/articles/home-warranty-claim-denied">claim denial guide</a> has a full appeal plan and the 10 most common denial reasons.</p>`,
+        },
+        {
+          heading: "Tips for a faster, fuller payout",
+          body: `<ul>
+<li>File as soon as you notice a problem - waiting can turn a covered failure into "secondary damage" or a pre-existing condition.</li>
+<li>Keep annual maintenance receipts, especially for HVAC.</li>
+<li>Be present for the visit and ask the technician to document the cause.</li>
+<li>Get every decision, cash offer and timeline in writing.</li>
+<li>Know your limits before the visit so you can budget for any overage.</li>
+<li>Escalate politely but quickly if scheduling stalls past 48 hours.</li>
+</ul>
+<p class="cta-row"><a href="/articles/home-warranty-guide">→ Read the complete home warranty guide</a></p>${DISCLAIMER}`,
         },
       ],
     },
@@ -1666,42 +1933,6 @@ export const homeWarrantyConfig: SiteConfig = {
         {
           heading: "Sources",
           body: `<p>American Home Shield plan pages (ShieldSilver, ShieldGold, ShieldPlatinum), coverage pages and real estate plan pages; NerdWallet, Forbes Advisor and This Old House reviews (2025-2026); Angi 2026 cost guides for AC replacement costs. Prices are reported ranges; confirm current pricing and the sample agreement for your state before buying.</p>${DISCLAIMER}`,
-        },
-      ],
-    },
-    {
-      slug: "select-home-warranty-cost",
-      title: "Select Home Warranty Cost: Plans, Promos and Fine Print",
-      description:
-        "What Select Home Warranty really costs - plan prices, service fees, promotions that require annual payment, add-ons and coverage caps.",
-      category: "Costs",
-      readTime: "5 min read",
-      publishedAt: "2026-10-12",
-      updatedAt: "2026-10-12",
-      heroColor: "#FFF3EA",
-      author: AUTHOR,
-      keyTakeaways: [
-        "Select's plans are reported at roughly $36-$64 a month before promotions.",
-        "Promotions like free months and $150 off typically require paying annually.",
-        "The service fee is usually about $60-$75, and the terms list a $75 cancellation fee.",
-        "Per-item caps around $500 are the main trade-off for the low price.",
-      ],
-      sections: [
-        {
-          heading: "How much does Select Home Warranty cost?",
-          body: `<div class="qa"><strong>Quick answer</strong>Select Home Warranty's plans are reported at roughly $36-$64 a month before promotions, or about $480-$525 a year with promotions applied, plus a service fee of about $60-$75 per claim. The trade-off for the low price is low caps - about $500 per item for many appliances and systems, according to third-party reviews.</div><p>Select's Bronze Care (appliances), Gold Care (systems) and Platinum Care (both) are reported at roughly $36-$64 a month before promotions, and around $480-$525 a year with promotions applied.</p>`,
-        },
-        {
-          heading: "Promotions",
-          body: `<p>Select commonly advertises "$150 off + 2 months free + free roof coverage." The free months typically apply when you pay for the year upfront, so compare the annual total rather than the headline.</p>`,
-        },
-        {
-          heading: "Service fee and add-ons",
-          body: `<p>The service fee is typically about $60-$75. Reported add-on prices include pool (~$8.33/mo), spa (~$5.83), septic (~$5.83) and well pump (~$3.33). Select's terms list a $75 cancellation fee.</p>`,
-        },
-        {
-          heading: "What are Select Home Warranty's coverage caps?",
-          body: `<p>Third-party reviews report caps of about $500 per item for many appliances, plumbing and electrical repairs, and about $3,000 per term for HVAC. That's the key trade-off. Compare with <a href="/choice-home-warranty-vs-select-home-warranty">Choice vs Select</a> or read the full <a href="/reviews/select-home-warranty">Select review</a>.</p><p class="cta-row"><a href="/articles/home-warranty-guide">→ Read the complete home warranty guide</a></p>${DISCLAIMER}`,
         },
       ],
     },

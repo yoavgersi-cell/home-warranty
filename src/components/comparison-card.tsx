@@ -1,7 +1,6 @@
 import { Check, ClipboardCheck, Star } from "lucide-react";
 import { RatingBadge } from "./rating-badge";
 import { ProviderCta } from "./provider-cta";
-import { SocialProofBubble, providerVisitStat } from "./social-proof-bubble";
 
 interface ComparisonCardProduct {
   id: string;
@@ -23,14 +22,12 @@ interface ComparisonCardProps {
   hideRank?: boolean;
   pageType?: "listing" | "review" | "battle" | "quiz_results";
   sourceFlow?: "main_comparison" | "provider_review" | "battle_page" | "matching_flow";
-  socialProof?: { number: string; text: string };
   linkPrefix?: string;
 }
 
 const arrowSvg = <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>;
 
-export function ComparisonCard({ product, hideRank, pageType = "listing", sourceFlow = "main_comparison", socialProof, linkPrefix = "" }: ComparisonCardProps) {
-  const showBubble = product.rank === 1 && !!socialProof;
+export function ComparisonCard({ product, hideRank, pageType = "listing", sourceFlow = "main_comparison", linkPrefix = "" }: ComparisonCardProps) {
   return (
     <article className="relative rounded-md border border-gray-200 bg-white shadow-sm transition-shadow hover:shadow-md overflow-hidden">
       {/* Rank badge - top-left, only bottom-right rounded */}
@@ -42,7 +39,7 @@ export function ComparisonCard({ product, hideRank, pageType = "listing", source
 
       {/* Badge (e.g. "Our Most Popular") */}
       {!hideRank && product.badge && (
-        <div className="absolute left-[34px] top-0 z-10 flex h-[28px] items-center rounded-br-lg bg-[#EBA51E] px-3 text-[11px] font-bold tracking-wide text-[#3A2A06] uppercase">
+        <div className="absolute left-[34px] top-0 z-10 flex h-[28px] items-center rounded-br-lg bg-[#EBA51E] px-3 text-[12px] font-bold tracking-wide text-[#3A2A06] uppercase">
           {product.badge}
         </div>
       )}
@@ -77,7 +74,7 @@ export function ComparisonCard({ product, hideRank, pageType = "listing", source
               </li>
             ))}
             {product.highlights[3] && (
-              <li className="mt-2 inline-flex items-center gap-1.5 whitespace-nowrap rounded-md bg-[#F5A623] px-2.5 py-1 text-[11.5px] font-bold leading-[1.3] text-[#3A2A06]">
+              <li className="mt-2 inline-flex items-center gap-1.5 whitespace-nowrap rounded-md bg-[#F5A623] px-2.5 py-1 text-[12px] font-bold leading-[1.3] text-[#3A2A06]">
                 <Star className="h-3.5 w-3.5 shrink-0 fill-[#3A2A06] text-[#3A2A06]" strokeWidth={2} />
                 {product.highlights[3]}
               </li>
@@ -89,7 +86,6 @@ export function ComparisonCard({ product, hideRank, pageType = "listing", source
         <div className="relative flex flex-col items-center justify-center gap-4 px-6 py-5 sm:w-[200px] sm:shrink-0">
           <RatingBadge rating={product.rating} label={product.ratingLabel} starRating={product.starRating} />
           <div className="relative w-full">
-            {showBubble && <SocialProofBubble number={providerVisitStat(product.id)} text={`visited ${product.name} this month`} />}
             <ProviderCta
               href={product.affiliateUrl}
               providerName={product.name}
@@ -97,7 +93,7 @@ export function ComparisonCard({ product, hideRank, pageType = "listing", source
               position={product.rank}
               pageType={pageType}
               sourceFlow={sourceFlow}
-              className="flex h-[42px] w-full items-center justify-center gap-2 rounded-lg bg-[#F08A3C] text-[15px] font-bold text-white transition-colors hover:bg-[#DE7429]"
+              className="flex h-[42px] w-full items-center justify-center gap-2 rounded-lg bg-[#B4500B] text-[15px] font-bold text-white transition-colors hover:bg-[#9A4309]"
             >
               Visit Site
               {arrowSvg}
@@ -157,7 +153,7 @@ export function ComparisonCard({ product, hideRank, pageType = "listing", source
           position={product.rank}
           pageType={pageType}
           sourceFlow={sourceFlow}
-          className="mt-5 flex h-[48px] w-full items-center justify-center gap-2 rounded-lg bg-[#F08A3C] text-[16px] font-bold text-white transition-colors hover:bg-[#DE7429]"
+          className="mt-5 flex h-[48px] w-full items-center justify-center gap-2 rounded-lg bg-[#B4500B] text-[16px] font-bold text-white transition-colors hover:bg-[#9A4309]"
         >
           Visit Site
           {arrowSvg}

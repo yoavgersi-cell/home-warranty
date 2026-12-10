@@ -144,7 +144,7 @@ export async function ThreeWayPageView({ trio, ctx }: { trio: ThreeWayComparison
                 providerSlug={p.id}
                 pageType="battle"
                 sourceFlow="battle_page"
-                className="flex h-[42px] items-center justify-center gap-1.5 rounded-xl bg-[#F08A3C] text-[13.5px] font-bold text-white transition-colors hover:bg-[#DE7429]"
+                className="flex h-[42px] items-center justify-center gap-1.5 rounded-xl bg-[#B4500B] text-[13.5px] font-bold text-white transition-colors hover:bg-[#9A4309]"
               >
                 Visit {p.name}
                 <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.5} />
@@ -165,7 +165,7 @@ export async function ThreeWayPageView({ trio, ctx }: { trio: ThreeWayComparison
             <table className="w-full min-w-[640px] table-fixed border-collapse text-left">
               <thead>
                 <tr className="border-b-2 border-gray-200 bg-gray-50/80">
-                  <th className="w-[19%] py-3.5 pl-4 pr-2 text-[11px] font-bold uppercase tracking-[0.06em] text-gray-500 sm:text-[12px]" />
+                  <th className="w-[19%] py-3.5 pl-4 pr-2 text-[12px] font-bold uppercase tracking-[0.06em] text-gray-500 sm:text-[12px]" />
                   {providers.map((p) => (
                     <th key={p.id} className="py-3.5 px-3 text-[14px] font-bold text-[#191919] sm:text-[15px]">
                       {p.name}

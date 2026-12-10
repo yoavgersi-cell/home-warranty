@@ -50,7 +50,7 @@ export function ExpertTeam({ experts }: { experts: Expert[] }) {
             {expert.specialties && expert.specialties.length > 0 && (
               <div className="mt-4 flex flex-wrap gap-1.5">
                 {expert.specialties.map((s) => (
-                  <span key={s} className="rounded-full bg-[#F08A3C]/[0.06] px-2.5 py-1 text-[11px] font-semibold text-[#B4500B]">
+                  <span key={s} className="rounded-full bg-[#F08A3C]/[0.06] px-2.5 py-1 text-[12px] font-semibold text-[#B4500B]">
                     {s}
                   </span>
                 ))}
