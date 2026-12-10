@@ -751,17 +751,7 @@ const battles: BattleData[] = [
     ],
     features: features("home-warranty-of-america", "home-service-club", { caps: "provider1", states: "provider1" }),
     updatedAt: UPDATED,
-  },];
-
-/**
- * Comparison pages written but not yet published. They are released two a
- * week (move the first two entries into `battles` above, set updatedAt to the
- * release date) so new pages reach Google gradually rather than all at once.
- * Exported so it isn't flagged as unused; nothing renders it.
- */
-export const battleQueue: BattleData[] = [
-  // Remaining matchups among our seven companies. Facts mirror FACTS above,
-  // our reviews and the coverage-limits / HVAC guides (Nov-Dec 2026).
+  },
   {
     slug: "american-home-shield-vs-home-warranty-of-america",
     provider1Id: "american-home-shield",
@@ -784,7 +774,7 @@ export const battleQueue: BattleData[] = [
       { name: "Price", winner: "tie", explanation: "AHS ranges from about $30 a month (systems only) to $90 (Platinum); HWA's sample quotes run about $48-$61. Comparable combined plans cost about the same.", supportingPoints: ["AHS ~$30-$90/mo", "HWA ~$48-$61/mo"] },
     ],
     features: features("american-home-shield", "home-warranty-of-america", { caps: "provider1", states: "provider2", since: "provider1" }),
-    updatedAt: "2026-12-05",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "choice-home-warranty-vs-2-10-home-buyers-warranty",
@@ -809,8 +799,18 @@ export const battleQueue: BattleData[] = [
       { name: "Availability", winner: "provider1", explanation: "Choice is sold everywhere except Washington; 2-10 is reported as unavailable in several states, including Alaska and Hawaii.", supportingPoints: ["Choice: not in WA", "2-10: several states excluded"] },
     ],
     features: features("choice-home-warranty", "2-10-home-buyers-warranty", { states: "provider1", caps: "provider2" }),
-    updatedAt: "2026-12-05",
-  },
+    updatedAt: "2026-12-10",
+  },];
+
+/**
+ * Comparison pages written but not yet published. They are released two a
+ * week (move the first two entries into `battles` above, set updatedAt to the
+ * release date) so new pages reach Google gradually rather than all at once.
+ * Exported so it isn't flagged as unused; nothing renders it.
+ */
+export const battleQueue: BattleData[] = [
+  // Remaining matchups among our seven companies. Facts mirror FACTS above,
+  // our reviews and the coverage-limits / HVAC guides (Nov-Dec 2026).
   {
     slug: "select-home-warranty-vs-first-american",
     provider1Id: "first-american",
