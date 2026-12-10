@@ -1010,12 +1010,7 @@ export const homeWarrantyConfig: SiteConfig = {
     featuredImageUrl: "/sidebar-featured.webp",
     featuredImageAlt: "Home warranty plans compared",
     featuredImageLink: "#",
-    blockOrder: ["socialProof", "secureBadge", "editorialReviews", "rankingMethodology", "disclosure"],
-  },
-
-  cardSocialProof: {
-    number: "12,600+",
-    text: "homeowners compared plans this month",
+    blockOrder: ["secureBadge", "editorialReviews", "rankingMethodology", "disclosure"],
   },
 
   ranking: {
