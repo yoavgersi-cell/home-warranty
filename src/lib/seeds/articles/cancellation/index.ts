@@ -17,8 +17,8 @@ export const cancellationGuide: ArticleData = {
     "How to cancel a home warranty: refund rules and cancellation fees for 7 companies, real dollar examples, state laws, and what to do if a refund never comes.",
   category: "Guides",
   readTime: "16 min read",
-  publishedAt: "2026-12-10",
-  updatedAt: "2026-12-10",
+  publishedAt: "2026-12-11",
+  updatedAt: "2026-12-11",
   heroColor: "#FFF4EC",
   author: "Top Home Warranty Editorial Team",
   keyTakeaways: [
