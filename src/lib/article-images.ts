@@ -21,6 +21,13 @@ export const ARTICLE_IMAGES = manifest as Record<string, ArticleImageEntry>;
 // enforced at build time by scripts/check-article-images.ts.
 export const IMAGE_REQUIRED_FROM = "2026-11-16";
 
+// Articles explicitly allowed to go live before their image exists (e.g. the
+// image API was unavailable). The build warns instead of failing for these;
+// remove a slug once its image is generated.
+export const IMAGE_PENDING: readonly string[] = [
+  "how-to-cancel-a-home-warranty", // OpenAI credits ran out on 2026-12-10
+];
+
 export function applyArticleImages(articles: ArticleData[]): ArticleData[] {
   return articles.map((a) => {
     const entry = ARTICLE_IMAGES[a.slug];

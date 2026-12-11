@@ -13,6 +13,7 @@ import { scamLettersGuide } from "./articles/scam-letters";
 import { hvacGuide } from "./articles/hvac";
 import { bestCompaniesGuide } from "./articles/best-companies";
 import { waitingPeriodGuide } from "./articles/waiting-period";
+import { cancellationGuide } from "./articles/cancellation";
 import { worthItGuide } from "./articles/worth-it";
 import { costGuide } from "./articles/cost";
 import { ahsAlternativesGuide } from "./articles/ahs-alternatives";
@@ -1641,6 +1642,7 @@ export const homeWarrantyConfig: SiteConfig = {
     scamLettersGuide,
     hvacGuide,
     waitingPeriodGuide,
+    cancellationGuide,
     stateHubGuide,
     texasGuide,
     californiaGuide,
