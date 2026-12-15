@@ -802,17 +802,7 @@ const battles: BattleData[] = [
     ],
     features: features("choice-home-warranty", "2-10-home-buyers-warranty", { states: "provider1", caps: "provider2" }),
     updatedAt: "2026-12-10",
-  },];
-
-/**
- * Comparison pages written but not yet published. They are released two a
- * week (move the first two entries into `battles` above, set updatedAt to the
- * release date) so new pages reach Google gradually rather than all at once.
- * Exported so it isn't flagged as unused; nothing renders it.
- */
-export const battleQueue: BattleData[] = [
-  // Remaining matchups among our seven companies. Facts mirror FACTS above,
-  // our reviews and the coverage-limits / HVAC guides (Nov-Dec 2026).
+  },
   {
     slug: "select-home-warranty-vs-first-american",
     provider1Id: "first-american",
@@ -836,7 +826,7 @@ export const battleQueue: BattleData[] = [
       { name: "Availability", winner: "provider2", explanation: "Select is reported unavailable in only a few states; First American sells in about 35-37 states plus D.C.", supportingPoints: ["Select: most states", "FA: ~35-37 states + DC"] },
     ],
     features: features("first-american", "select-home-warranty", { caps: "provider1", price: "provider2" }),
-    updatedAt: "2026-12-05",
+    updatedAt: "2026-12-15",
   },
   {
     slug: "select-home-warranty-vs-home-service-club",
@@ -860,8 +850,18 @@ export const battleQueue: BattleData[] = [
       { name: "Plan options", winner: "provider1", explanation: "Select's Bronze, Gold and Platinum Care map neatly to appliances, systems or both.", supportingPoints: ["Three clear tiers"] },
     ],
     features: features("select-home-warranty", "home-service-club", { price: "provider1" }),
-    updatedAt: "2026-12-05",
-  },
+    updatedAt: "2026-12-15",
+  },];
+
+/**
+ * Comparison pages written but not yet published. They are released two a
+ * week (move the first two entries into `battles` above, set updatedAt to the
+ * release date) so new pages reach Google gradually rather than all at once.
+ * Exported so it isn't flagged as unused; nothing renders it.
+ */
+export const battleQueue: BattleData[] = [
+  // Remaining matchups among our seven companies. Facts mirror FACTS above,
+  // our reviews and the coverage-limits / HVAC guides (Nov-Dec 2026).
   {
     slug: "select-home-warranty-vs-2-10-home-buyers-warranty",
     provider1Id: "2-10-home-buyers-warranty",
