@@ -25,9 +25,6 @@ export const IMAGE_REQUIRED_FROM = "2026-11-16";
 // image API was unavailable). The build warns instead of failing for these;
 // remove a slug once its image is generated.
 export const IMAGE_PENDING: readonly string[] = [
-  "how-to-cancel-a-home-warranty", // OpenAI credits ran out on 2026-12-10
-  "home-warranty-customer-service", // OpenAI credits still exhausted on 2026-12-14
-  "does-a-home-warranty-cover-plumbing", // OpenAI credits still exhausted on 2026-12-17
 ];
 
 export function applyArticleImages(articles: ArticleData[]): ArticleData[] {
