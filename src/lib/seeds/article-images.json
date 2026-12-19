@@ -270,5 +270,29 @@
     "height": 864,
     "model": "gpt-image-2",
     "generatedAt": "2026-12-04"
+  },
+  "how-to-cancel-a-home-warranty": {
+    "image": "/article-images/how-to-cancel-a-home-warranty.webp",
+    "imageAlt": "Modern water heater with digital control panel installed in a basement near wooden shelves holding papers and a plant.",
+    "width": 1536,
+    "height": 864,
+    "model": "gpt-image-2",
+    "generatedAt": "2026-12-19"
+  },
+  "home-warranty-customer-service": {
+    "image": "/article-images/home-warranty-customer-service.webp",
+    "imageAlt": "Technician holding a clipboard inspecting a home's HVAC system with a bedroom visible in the background.",
+    "width": 1536,
+    "height": 864,
+    "model": "gpt-image-2",
+    "generatedAt": "2026-12-19"
+  },
+  "does-a-home-warranty-cover-plumbing": {
+    "image": "/article-images/does-a-home-warranty-cover-plumbing.webp",
+    "imageAlt": "Copper plumbing pipes with a visible water drip leaking into a metal tray below in a basement setting.",
+    "width": 1536,
+    "height": 864,
+    "model": "gpt-image-2",
+    "generatedAt": "2026-12-19"
   }
 }
