@@ -15,6 +15,7 @@ import { bestCompaniesGuide } from "./articles/best-companies";
 import { waitingPeriodGuide } from "./articles/waiting-period";
 import { cancellationGuide } from "./articles/cancellation";
 import { customerServiceGuide } from "./articles/customer-service";
+import { plumbingGuide } from "./articles/plumbing";
 import { worthItGuide } from "./articles/worth-it";
 import { costGuide } from "./articles/cost";
 import { ahsAlternativesGuide } from "./articles/ahs-alternatives";
@@ -1645,6 +1646,7 @@ export const homeWarrantyConfig: SiteConfig = {
     waitingPeriodGuide,
     cancellationGuide,
     customerServiceGuide,
+    plumbingGuide,
     stateHubGuide,
     texasGuide,
     californiaGuide,
