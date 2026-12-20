@@ -852,17 +852,7 @@ const battles: BattleData[] = [
     ],
     features: features("select-home-warranty", "home-service-club", { price: "provider1" }),
     updatedAt: "2026-12-15",
-  },];
-
-/**
- * Comparison pages written but not yet published. They are released two a
- * week (move the first two entries into `battles` above, set updatedAt to the
- * release date) so new pages reach Google gradually rather than all at once.
- * Exported so it isn't flagged as unused; nothing renders it.
- */
-export const battleQueue: BattleData[] = [
-  // Remaining matchups among our seven companies. Facts mirror FACTS above,
-  // our reviews and the coverage-limits / HVAC guides (Nov-Dec 2026).
+  },
   {
     slug: "select-home-warranty-vs-2-10-home-buyers-warranty",
     provider1Id: "2-10-home-buyers-warranty",
@@ -886,7 +876,7 @@ export const battleQueue: BattleData[] = [
       { name: "Home buyers", winner: "provider1", explanation: "2-10's buyer plans start at closing and it has strong builder relationships.", supportingPoints: ["Real estate and builder programs"] },
     ],
     features: features("2-10-home-buyers-warranty", "select-home-warranty", { caps: "provider1" }),
-    updatedAt: "2026-12-05",
+    updatedAt: "2026-12-20",
   },
   {
     slug: "first-american-vs-home-warranty-of-america",
@@ -910,8 +900,18 @@ export const battleQueue: BattleData[] = [
       { name: "Price", winner: "tie", explanation: "HWA's sample quotes run about $48-$61 a month; First American ranges about $37-$142 by plan and state.", supportingPoints: ["Similar for comparable plans"] },
     ],
     features: features("first-american", "home-warranty-of-america", { caps: "provider1", states: "provider2" }),
-    updatedAt: "2026-12-05",
-  },
+    updatedAt: "2026-12-20",
+  },];
+
+/**
+ * Comparison pages written but not yet published. They are released two a
+ * week (move the first two entries into `battles` above, set updatedAt to the
+ * release date) so new pages reach Google gradually rather than all at once.
+ * Exported so it isn't flagged as unused; nothing renders it.
+ */
+export const battleQueue: BattleData[] = [
+  // Remaining matchups among our seven companies. Facts mirror FACTS above,
+  // our reviews and the coverage-limits / HVAC guides (Nov-Dec 2026).
   {
     slug: "first-american-vs-home-service-club",
     provider1Id: "first-american",
