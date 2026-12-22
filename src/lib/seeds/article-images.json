@@ -294,5 +294,13 @@
     "height": 864,
     "model": "gpt-image-2",
     "generatedAt": "2026-12-19"
+  },
+  "new-home-builder-warranty": {
+    "image": "/article-images/new-home-builder-warranty.webp",
+    "imageAlt": "Unfinished basement with exposed wooden framing, concrete foundation, and visible plumbing and ductwork.",
+    "width": 1536,
+    "height": 864,
+    "model": "gpt-image-2",
+    "generatedAt": "2026-12-21"
   }
 }
