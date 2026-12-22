@@ -902,17 +902,7 @@ const battles: BattleData[] = [
     ],
     features: features("first-american", "home-warranty-of-america", { caps: "provider1", states: "provider2" }),
     updatedAt: "2026-12-20",
-  },];
-
-/**
- * Comparison pages written but not yet published. They are released two a
- * week (move the first two entries into `battles` above, set updatedAt to the
- * release date) so new pages reach Google gradually rather than all at once.
- * Exported so it isn't flagged as unused; nothing renders it.
- */
-export const battleQueue: BattleData[] = [
-  // Remaining matchups among our seven companies. Facts mirror FACTS above,
-  // our reviews and the coverage-limits / HVAC guides (Nov-Dec 2026).
+  },
   {
     slug: "first-american-vs-home-service-club",
     provider1Id: "first-american",
@@ -934,7 +924,7 @@ export const battleQueue: BattleData[] = [
       { name: "Availability", winner: "provider2", explanation: "First American sells in about 35-37 states plus D.C.; The Home Service Club reports no excluded states.", supportingPoints: ["FA: ~35-37 states + DC"] },
     ],
     features: features("first-american", "home-service-club", { caps: "provider1" }),
-    updatedAt: "2026-12-05",
+    updatedAt: "2026-12-22",
   },
   {
     slug: "home-warranty-of-america-vs-2-10-home-buyers-warranty",
@@ -958,8 +948,18 @@ export const battleQueue: BattleData[] = [
       { name: "Home buyers", winner: "provider2", explanation: "2-10 is a specialist in builder and real estate warranties, with buyer coverage starting at closing.", supportingPoints: ["Builder programs"] },
     ],
     features: features("home-warranty-of-america", "2-10-home-buyers-warranty", { states: "provider1" }),
-    updatedAt: "2026-12-05",
-  },
+    updatedAt: "2026-12-22",
+  },];
+
+/**
+ * Comparison pages written but not yet published. They are released two a
+ * week (move the first two entries into `battles` above, set updatedAt to the
+ * release date) so new pages reach Google gradually rather than all at once.
+ * Exported so it isn't flagged as unused; nothing renders it.
+ */
+export const battleQueue: BattleData[] = [
+  // Remaining matchups among our seven companies. Facts mirror FACTS above,
+  // our reviews and the coverage-limits / HVAC guides (Nov-Dec 2026).
   {
     slug: "home-service-club-vs-2-10-home-buyers-warranty",
     provider1Id: "2-10-home-buyers-warranty",
