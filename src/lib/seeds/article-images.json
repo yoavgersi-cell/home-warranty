@@ -310,5 +310,13 @@
     "height": 864,
     "model": "gpt-image-2",
     "generatedAt": "2026-12-24"
+  },
+  "home-warranty-for-mobile-homes": {
+    "image": "/article-images/home-warranty-for-mobile-homes.webp",
+    "imageAlt": "Technician in a navy shirt and cap inspecting an outdoor air conditioning unit beside a beige manufactured home.",
+    "width": 1536,
+    "height": 864,
+    "model": "gpt-image-2",
+    "generatedAt": "2026-12-28"
   }
 }
