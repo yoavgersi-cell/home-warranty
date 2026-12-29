@@ -951,17 +951,7 @@ const battles: BattleData[] = [
     ],
     features: features("home-warranty-of-america", "2-10-home-buyers-warranty", { states: "provider1" }),
     updatedAt: "2026-12-22",
-  },];
-
-/**
- * Comparison pages written but not yet published. They are released two a
- * week (move the first two entries into `battles` above, set updatedAt to the
- * release date) so new pages reach Google gradually rather than all at once.
- * Exported so it isn't flagged as unused; nothing renders it.
- */
-export const battleQueue: BattleData[] = [
-  // Remaining matchups among our seven companies. Facts mirror FACTS above,
-  // our reviews and the coverage-limits / HVAC guides (Nov-Dec 2026).
+  },
   {
     slug: "home-service-club-vs-2-10-home-buyers-warranty",
     provider1Id: "2-10-home-buyers-warranty",
@@ -981,11 +971,21 @@ export const battleQueue: BattleData[] = [
     categories: [
       { name: "Coverage limits", winner: "provider1", explanation: "2-10: $5,000 per HVAC system, $2,000 per appliance, $50,000 per term. HSC: $300-$2,000 per item and $6,000-$9,000 per year.", supportingPoints: ["2-10: higher limits", "HSC: low caps"] },
       { name: "Older equipment", winner: "provider2", explanation: "The Home Service Club advertises coverage regardless of age, make or model.", supportingPoints: ["Age-agnostic coverage"] },
-      { name: "Price", winner: "tie", explanation: "HSC runs about $54-$67 a month; 2-10 prices by address.", supportingPoints: ["Compare quotes"] },
+      { name: "Price", winner: "tie", explanation: "HSC runs about $54-$67 a month; 2-10 starts around $27-$35 a month but prices by address and plan.", supportingPoints: ["Compare quotes"] },
     ],
     features: features("2-10-home-buyers-warranty", "home-service-club", { caps: "provider1" }),
-    updatedAt: "2026-12-05",
-  },
+    updatedAt: "2026-12-29",
+  },];
+
+/**
+ * Comparison pages written but not yet published. They are released two a
+ * week (move the first two entries into `battles` above, set updatedAt to the
+ * release date) so new pages reach Google gradually rather than all at once.
+ * Exported so it isn't flagged as unused; nothing renders it.
+ */
+export const battleQueue: BattleData[] = [
+  // Remaining matchups among our seven companies. Facts mirror FACTS above,
+  // our reviews and the coverage-limits / HVAC guides (Nov-Dec 2026).
 ];
 
 const AUTHOR = "Top Home Warranty Editorial Team";
