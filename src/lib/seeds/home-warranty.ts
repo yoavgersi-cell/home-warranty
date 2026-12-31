@@ -19,6 +19,7 @@ import { plumbingGuide } from "./articles/plumbing";
 import { builderWarrantyGuide } from "./articles/builder-warranty";
 import { rentalPropertyGuide } from "./articles/rental-property";
 import { mobileHomeGuide } from "./articles/mobile-homes";
+import { condoGuide } from "./articles/condo";
 import { worthItGuide } from "./articles/worth-it";
 import { costGuide } from "./articles/cost";
 import { ahsAlternativesGuide } from "./articles/ahs-alternatives";
@@ -1651,7 +1652,7 @@ export const homeWarrantyConfig: SiteConfig = {
     customerServiceGuide,
     plumbingGuide,
     builderWarrantyGuide,
-    rentalPropertyGuide, mobileHomeGuide,
+    rentalPropertyGuide, mobileHomeGuide, condoGuide,
     stateHubGuide,
     texasGuide,
     californiaGuide,
