@@ -25,7 +25,6 @@ export const IMAGE_REQUIRED_FROM = "2026-11-16";
 // image API was unavailable). The build warns instead of failing for these;
 // remove a slug once its image is generated.
 export const IMAGE_PENDING: readonly string[] = [
-  "home-warranty-for-condo",
 ];
 
 export function applyArticleImages(articles: ArticleData[]): ArticleData[] {

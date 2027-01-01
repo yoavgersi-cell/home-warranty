@@ -318,5 +318,13 @@
     "height": 864,
     "model": "gpt-image-2",
     "generatedAt": "2026-12-28"
+  },
+  "home-warranty-for-condo": {
+    "image": "/article-images/home-warranty-for-condo.webp",
+    "imageAlt": "Modern condo kitchen with wood cabinets, stainless steel appliances, a sink under a window, and an open door revealing a water heater.",
+    "width": 1536,
+    "height": 864,
+    "model": "gpt-image-2",
+    "generatedAt": "2027-01-01"
   }
 }
